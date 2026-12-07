@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#6558d9">
+<title>آموزش نوین KAUIP | نسخه ۵ آفلاین</title>
+<style>
+:root{--bg:#f5f6fc;--card:#fff;--text:#20223a;--muted:#777b96;--line:#e8e9f3;--primary:#6558d9;--primary2:#8778f2;--soft:#efedff;--green:#169b72;--orange:#df8b24;--red:#d84f68;--shadow:0 12px 34px #27264b0d}
+[data-theme="dark"]{--bg:#151626;--card:#202137;--text:#f1f1fc;--muted:#a4a6c2;--line:#343650;--primary:#a197ff;--primary2:#7c70e9;--soft:#302c51;--green:#55d5a8;--orange:#ffc16b;--red:#ff7f99;--shadow:0 12px 34px #0002}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Tahoma,"Arial",sans-serif;line-height:1.7;transition:background .2s,color .2s}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}.app{max-width:1150px;margin:auto;padding:18px 16px 92px}.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}.brand{display:flex;align-items:center;gap:11px}.logo{width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,var(--primary),#b7a5ff);display:grid;place-items:center;color:white;font-size:23px;font-weight:900;box-shadow:0 8px 20px #6558d933}.brand h1{font-size:19px;margin:0}.brand p{font-size:11px;color:var(--muted);margin:0}.iconbtn{background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:13px;padding:9px 12px}.hero{background:linear-gradient(120deg,#6558d9,#8d7cf2 70%,#b5a5ff);border-radius:26px;padding:24px;color:white;position:relative;overflow:hidden;box-shadow:0 16px 36px #6558d92b}.hero:after{content:"✦";font-size:140px;position:absolute;left:24px;top:-30px;opacity:.13}.hero h2{margin:0 0 5px;font-size:24px;position:relative;z-index:1}.hero p{margin:0 0 18px;opacity:.9;max-width:540px;position:relative;z-index:1}.grade-row{display:flex;gap:8px;flex-wrap:wrap;position:relative;z-index:1}.grade{border:1px solid #ffffff6e;background:#ffffff20;color:white;border-radius:13px;padding:8px 14px}.grade.active{background:white;color:#5144c4;font-weight:bold}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.stat,.panel,.subject-card,.feature{background:var(--card);border:1px solid var(--line);border-radius:19px;box-shadow:var(--shadow)}.stat{padding:15px}.stat .num{font-size:24px;font-weight:bold}.stat .label{font-size:12px;color:var(--muted)}.section-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:25px 0 12px}.section-head h2{font-size:18px;margin:0}.section-head small{color:var(--muted)}.features{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.feature{padding:17px;text-align:right;color:var(--text);transition:transform .15s}.feature:hover{transform:translateY(-2px)}.feature .emoji{width:42px;height:42px;border-radius:14px;background:var(--soft);display:grid;place-items:center;font-size:22px;margin-bottom:8px}.feature b{display:block;font-size:14px}.feature small{color:var(--muted);font-size:11px}.subject-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.subject-card{padding:16px;display:flex;gap:12px;align-items:center;text-align:right;color:var(--text);width:100%}.subject-icon{width:45px;height:45px;border-radius:15px;display:grid;place-items:center;font-size:22px;background:var(--soft);flex-shrink:0}.subject-card b{display:block}.subject-card small{color:var(--muted)}.view{display:none}.view.active{display:block}.panel{padding:18px;margin-top:14px}.back{background:var(--soft);color:var(--primary);border-radius:12px;padding:8px 12px;margin-bottom:12px}.muted{color:var(--muted)}.field{display:flex;flex-direction:column;gap:5px;margin-bottom:12px}.field label{font-size:12px;color:var(--muted)}input,select,textarea{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px;color:var(--text);width:100%;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--primary)}.btn{background:var(--primary);color:white;border-radius:12px;padding:10px 15px;font-weight:bold}.btn.secondary{background:var(--soft);color:var(--primary)}.btn.danger{background:#ffedf0;color:var(--red)}.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1}.item{border:1px solid var(--line);border-radius:14px;padding:12px;margin:9px 0;display:flex;align-items:center;justify-content:space-between;gap:10px}.item.done{opacity:.6}.item.done .item-title{text-decoration:line-through}.item-title{font-weight:bold}.item small{display:block;color:var(--muted);font-size:11px}.tiny{padding:6px 9px;border-radius:10px;background:var(--soft);color:var(--primary);font-size:12px}.quiz-question{font-size:18px;font-weight:bold;margin:10px 0 16px}.option{display:block;width:100%;text-align:right;background:var(--bg);border:1px solid var(--line);color:var(--text);padding:12px;border-radius:13px;margin:8px 0}.option.correct{border-color:var(--green);background:#e1f8ef;color:#087a58}.option.wrong{border-color:var(--red);background:#ffedf0;color:#b82d48}.feedback{padding:12px;border-radius:12px;background:var(--soft);margin:12px 0}.progress{height:9px;background:var(--line);border-radius:20px;overflow:hidden}.progress div{height:100%;background:linear-gradient(90deg,var(--primary),#a79aff);width:0;transition:width .3s}.empty{text-align:center;padding:24px;color:var(--muted)}.bottom-nav{position:fixed;bottom:0;left:0;right:0;z-index:5;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;gap:5px;padding:8px max(10px,env(safe-area-inset-right)) calc(8px + env(safe-area-inset-bottom));}.navbtn{flex:1;max-width:150px;background:transparent;color:var(--muted);padding:7px 4px;border-radius:12px;font-size:11px}.navbtn span{display:block;font-size:19px}.navbtn.active{background:var(--soft);color:var(--primary);font-weight:bold}.footer{text-align:center;color:var(--muted);font-size:11px;margin-top:28px}.pill{display:inline-block;background:var(--soft);color:var(--primary);border-radius:99px;padding:3px 9px;font-size:11px}
+.ai-shell{display:flex;flex-direction:column;gap:12px}.ai-notice{font-size:12px;color:var(--muted);background:var(--soft);padding:10px 12px;border-radius:12px}.ai-messages{height:min(55vh,520px);min-height:260px;overflow-y:auto;display:flex;flex-direction:column;gap:10px;padding:4px}.ai-msg{max-width:88%;padding:11px 13px;border-radius:16px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}.ai-msg.user{align-self:flex-start;background:var(--primary);color:#fff;border-bottom-right-radius:5px}.ai-msg.bot{align-self:flex-end;background:var(--soft);color:var(--text);border-bottom-left-radius:5px}.ai-msg.error{border:1px solid var(--red)}.ai-compose{display:flex;gap:8px;align-items:flex-end}.ai-compose textarea{min-height:48px;max-height:120px;resize:vertical}.ai-compose button{flex:0 0 auto;min-height:46px}.ai-status{font-size:12px;color:var(--muted);min-height:20px}
+@media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}.features{grid-template-columns:repeat(2,1fr)}.subject-grid{grid-template-columns:repeat(2,1fr)}.hero{padding:20px}.hero h2{font-size:21px}.app{padding:13px 12px 100px}.stat{padding:12px}.stat .num{font-size:21px}}
+@media(max-width:390px){.subject-grid{grid-template-columns:1fr}.brand h1{font-size:16px}.feature{padding:13px}}
+
+/* KAUIP GOD MODE visual upgrade */
+:root{--primary:#6d4aff;--primary2:#a78bfa;--glow:#8b5cf6}
+body{background:radial-gradient(ellipse at 12% 0%,#ddd6fe66,transparent 36%),radial-gradient(ellipse at 100% 12%,#c4b5fd55,transparent 30%),var(--bg)}
+[data-theme="dark"] body{background:radial-gradient(ellipse at 10% 0%,#6d28d933,transparent 38%),radial-gradient(ellipse at 100% 10%,#4338ca33,transparent 32%),var(--bg)}
+.logo{background:linear-gradient(135deg,#4f46e5,#a855f7 55%,#ec4899);box-shadow:0 0 0 4px #8b5cf622,0 12px 28px #6d28d955}
+.hero{background:linear-gradient(120deg,#312e81 0%,#6d28d9 48%,#a855f7 100%);box-shadow:0 18px 48px #6d28d944}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 20%,#ffffff14 48%,transparent 70%);pointer-events:none}
+.stat,.panel,.subject-card,.feature{backdrop-filter:blur(12px);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.feature:hover,.subject-card:hover{transform:translateY(-4px);border-color:var(--primary);box-shadow:0 16px 34px #6d28d91c}
+.btn{background:linear-gradient(120deg,#5b45dc,#8b5cf6);box-shadow:0 7px 18px #6d28d922}
+.btn:active,.feature:active,.subject-card:active{transform:scale(.98)}
+.pill{font-weight:bold}
+.ai-quick{display:flex;gap:7px;flex-wrap:wrap}
+.ai-quick button{background:var(--soft);color:var(--primary);border:1px solid var(--line);padding:7px 10px;border-radius:99px;font-size:12px}
+.ai-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ai-tools button{background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:9px;font-size:12px}
+.ai-msg.bot{border:1px solid var(--line)}
+.ai-msg .answer-tag{font-size:10px;color:var(--primary);font-weight:bold;display:block;margin-bottom:4px}
+.note-area{min-height:120px}
+@media(max-width:480px){.ai-tools{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+</style>
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+ <div class="brand"><div class="logo">آ</div><div><h1>آموزش نوین <span class="pill">5.0 KAUIP</span></h1><p>سازنده: رضا بابازاده[KAUIP]</p></div></div>
+ <button class="iconbtn" id="themeBtn" aria-label="تغییر پوسته">🌙</button>
+</header>
+
+<section id="homeView" class="view active">
+ <div class="hero"><h2>سلام، آمادهٔ یادگیری هستی؟ ✨</h2><p>درس بخوان، تمرین کن و قدم‌به‌قدم پیشرفتت را ببین. ابزارهای موردنیازت همه یک‌جا هستند.</p>
+ <div class="grade-row"><button class="grade active" data-grade="7">پایه هفتم</button><button class="grade" data-grade="8">پایه هشتم</button><button class="grade" data-grade="9">پایه نهم</button></div></div>
+ <div class="stats">
+  <div class="stat"><div class="num" id="statTasks">۰</div><div class="label">تکلیف باقی‌مانده</div></div>
+  <div class="stat"><div class="num" id="statExams">۰</div><div class="label">امتحان پیشِ رو</div></div>
+  <div class="stat"><div class="num" id="statQuizzes">۰</div><div class="label">آزمون انجام‌شده</div></div>
+  <div class="stat"><div class="num" id="statAccuracy">—</div><div class="label">میانگین پاسخ صحیح</div></div>
+ </div>
+ <div class="section-head"><h2>دسترسی سریع</h2><small>همه‌چیز برای مدرسه</small></div>
+ <div class="features">
+  <button class="feature" data-open="subjects"><div class="emoji">📚</div><b>درس‌ها و تمرین‌ها</b><small>انتخاب درس و آزمون</small></button>
+  <button class="feature" data-open="tasks"><div class="emoji">📝</div><b>تکالیف من</b><small>برنامه‌ریزی و پیگیری</small></button>
+  <button class="feature" data-open="exams"><div class="emoji">🗓️</div><b>امتحانات من</b><small>تاریخ‌ها و آمادگی</small></button>
+  <button class="feature" data-open="planner"><div class="emoji">🎯</div><b>برنامهٔ مطالعه</b><small>هدف روزانه و هفتگی</small></button>
+ </div>
+ <div class="section-head"><h2>✨ ابزارهای هوشمند تمرین</h2><small>تمرین متنوع‌تر</small></div>
+  <div class="features">
+   <button class="feature" data-open="tools"><div class="emoji">🧠</div><b>آزمون جامع</b><small>۲۰ سؤال ترکیبی</small></button>
+   <button class="feature" data-action="daily"><div class="emoji">🔥</div><b>چالش روزانه</b><small>۱۰ سؤال تصادفی</small></button>
+   <button class="feature" data-open="tools"><div class="emoji">🃏</div><b>فلش‌کارت</b><small>مرور پرسش و پاسخ</small></button>
+   <button class="feature" data-open="tools"><div class="emoji">🔖</div><b>سؤال‌های ذخیره‌شده</b><small>مرور سؤال‌های مهم</small></button>
+   <button class="feature" data-open="ai"><div class="emoji">🤖</div><b>دستیار هوشمند KAUIP</b><small>پاسخ‌یار آفلاین و آموزشی</small></button>
+  </div>
+<div class="section-head"><h2>درس‌های پایهٔ <span id="gradeTitle">هفتم</span></h2><small>برای شروع انتخاب کن</small></div>
+ <div class="subject-grid" id="homeSubjects"></div>
+ <div class="section-head"><h2>یادآوری امروز</h2></div>
+ <div class="panel" id="todaySummary"></div>
+</section>
+
+<section id="subjectsView" class="view">
+ <div class="section-head"><h2>📚 درس‌ها و تمرین‌ها</h2><small>پایهٔ <span class="gradeLabel">هفتم</span></small></div>
+ <div class="field"><label>جست‌وجوی درس</label><input id="subjectSearch" placeholder="مثلاً ریاضی یا علوم..."></div>
+ <div class="subject-grid" id="allSubjects"></div>
+</section>
+
+<section id="quizView" class="view">
+ <button class="back" data-open="subjects">← بازگشت به درس‌ها</button>
+ <div class="panel">
+  <div class="section-head"><h2 id="quizTitle">آزمون</h2><span class="pill" id="quizCounter">سؤال ۱</span></div>
+  <div class="progress"><div id="quizProgress"></div></div>
+  <div id="quizBody"></div>
+ </div>
+</section>
+
+<section id="tasksView" class="view">
+ <div class="section-head"><h2>📝 تکالیف من</h2><small>کارهای درسی‌ات را مدیریت کن</small></div>
+ <div class="panel"><div class="row"><div class="field"><label>عنوان تکلیف</label><input id="taskTitle" placeholder="مثلاً حل تمرین صفحه ۲۴"></div><div class="field"><label>درس</label><select id="taskSubject"></select></div></div><div class="row"><div class="field"><label>تاریخ تحویل</label><input id="taskDate" type="date"></div><div class="field"><label>توضیح (اختیاری)</label><input id="taskNote" placeholder="شماره سؤال یا صفحه"></div></div><button class="btn" id="addTask">+ ثبت تکلیف</button></div>
+ <div class="section-head"><h2>فهرست تکالیف</h2><select id="taskFilter" style="width:auto"><option value="all">همه</option><option value="open">انجام‌نشده</option><option value="done">انجام‌شده</option></select></div><div id="taskList" class="panel"></div>
+</section>
+
+<section id="examsView" class="view">
+ <div class="section-head"><h2>🗓️ امتحانات من</h2><small>برای امتحان‌ها آماده شو</small></div>
+ <div class="panel"><div class="row"><div class="field"><label>درس</label><select id="examSubject"></select></div><div class="field"><label>تاریخ امتحان</label><input id="examDate" type="date"></div></div><div class="field"><label>مباحث امتحان</label><input id="examTopics" placeholder="مثلاً فصل ۱ و ۲"></div><button class="btn" id="addExam">+ ثبت امتحان</button></div>
+ <div class="section-head"><h2>امتحان‌های ثبت‌شده</h2></div><div id="examList" class="panel"></div>
+</section>
+
+<section id="plannerView" class="view">
+ <div class="section-head"><h2>🎯 برنامهٔ مطالعه</h2><small>هدف‌های کوچک، پیشرفت بزرگ</small></div>
+ <div class="panel"><div class="row"><div class="field"><label>هدف امروز</label><input id="dailyGoal" placeholder="مثلاً ۳۰ دقیقه ریاضی"></div><div class="field"><label>مدت مطالعه (دقیقه)</label><input id="dailyMinutes" type="number" min="5" max="600" placeholder="۳۰"></div></div><button class="btn" id="saveGoal">ذخیرهٔ هدف امروز</button><div id="goalDisplay" style="margin-top:14px"></div></div>
+ <div class="panel"><h3 style="margin-top:0">⏱️ زمان‌سنج مطالعه</h3><p class="muted">یک بازهٔ کوتاه انتخاب کن و با تمرکز درس بخوان.</p><div class="row"><button class="btn secondary timerPick" data-min="15">۱۵ دقیقه</button><button class="btn secondary timerPick" data-min="25">۲۵ دقیقه</button><button class="btn secondary timerPick" data-min="45">۴۵ دقیقه</button></div><div style="font-size:38px;text-align:center;font-weight:bold;margin:15px" id="timerDisplay">۲۵:۰۰</div><div class="row"><button class="btn" id="timerStart">شروع</button><button class="btn secondary" id="timerReset">بازنشانی</button></div><p id="timerMsg" class="muted" style="text-align:center"></p></div>
+ <div class="panel"><h3 style="margin-top:0">💡 چند روش مفید مطالعه</h3><div class="item"><div>📌 <b>مرور فعال</b><small>بعد از خواندن، کتاب را ببند و نکته‌ها را از حافظه بگو.</small></div></div><div class="item"><div>⏳ <b>بازه‌های کوتاه</b><small>۲۵ دقیقه مطالعه و سپس استراحت کوتاه را امتحان کن.</small></div></div><div class="item"><div>🔁 <b>مرور فاصله‌دار</b><small>مطالب را امروز، فردا و چند روز بعد دوباره مرور کن.</small></div></div><div class="item"><div>✍️ <b>حل تمرین</b><small>فقط نخوان؛ بدون نگاه‌کردن به پاسخ، خودت تمرین حل کن.</small></div></div></div>
+</section>
+
+<section id="progressView" class="view">
+ <div class="section-head"><h2>📊 پیشرفت من</h2><small>پیشرفت خودت را دنبال کن</small></div>
+ <div class="stats"><div class="stat"><div class="num" id="progressTotal">۰</div><div class="label">آزمون انجام‌شده</div></div><div class="stat"><div class="num" id="progressCorrect">۰</div><div class="label">پاسخ صحیح</div></div><div class="stat"><div class="num" id="progressAccuracy">—</div><div class="label">میانگین دقت</div></div><div class="stat"><div class="num" id="progressTasks">۰</div><div class="label">تکلیف تکمیل‌شده</div></div></div>
+ <div class="panel"><h3 style="margin-top:0">نتایج اخیر</h3><div id="resultList"></div></div>
+ <div class="panel"><h3 style="margin-top:0">📌 یادآوری</h3><p class="muted">نتیجه‌ها روی همین دستگاه ذخیره می‌شوند. برای حفظ حریم خصوصی، از اطلاعات شخصی غیرضروری استفاده نکن.</p><button class="btn secondary" id="exportData">خروجی پشتیبان اطلاعات</button> <button class="btn danger" id="clearResults">پاک‌کردن نتایج آزمون</button></div>
+</section>
+
+<section id="settingsView" class="view">
+ <div class="section-head"><h2>⚙️ تنظیمات و دربارهٔ برنامه</h2></div>
+ <div class="panel"><h3>ظاهر برنامه</h3><p class="muted">می‌توانی حالت روشن یا تاریک را انتخاب کنی.</p><button class="btn secondary" id="themeToggle2">تغییر حالت روشن/تاریک</button></div>
+ <div class="panel"><h3>دربارهٔ آموزش نوین</h3><p>یک همراه آموزشی برای تمرین، برنامه‌ریزی و پیگیری یادگیری دانش‌آموزان پایه‌های هفتم، هشتم و نهم.</p><p><b>سازنده: رضا بابازاده[KAUIP]</b></p><p class="muted">نسخهٔ ۵.۰ · بانک تمرین توسعه‌یافته · دستیار آموزشی آفلاین · داده‌ها روی دستگاه ذخیره می‌شوند.</p></div>
+ <div class="panel"><h3>پشتیبان‌گیری</h3><p class="muted">اطلاعات این برنامه فقط در همین مرورگر/دستگاه ذخیره می‌شود. اگر داده‌های مرورگر پاک شوند، ممکن است اطلاعات حذف شوند؛ هر از گاهی خروجی پشتیبان بگیر.</p><button class="btn" id="exportData2">ذخیرهٔ نسخهٔ پشتیبان</button></div>
+</section>
+
+<section id="toolsView" class="view">
+ <div class="section-head"><h2>✨ ابزارهای یادگیری</h2><small>پایهٔ <span class="gradeLabel">هفتم</span></small></div>
+
+ <div class="features" style="margin:12px 0">
+  <button class="feature" data-open="notes"><div class="emoji">🗒️</div><b>دفترچهٔ یادداشت</b><small>یادداشت‌های آفلاین</small></button>
+  <button class="feature" data-open="calculator"><div class="emoji">🧮</div><b>ماشین‌حساب</b><small>محاسبات درسی</small></button>
+  <button class="feature" data-open="converter"><div class="emoji">📏</div><b>تبدیل واحد</b><small>طول، جرم و زمان</small></button>
+ </div>
+
+ <div class="panel"><h3 style="margin-top:0">📚 بانک تمرین KAUIP 5.0</h3><p class="muted">بانک شامل پرسش‌های نسخهٔ پایه و پرسش‌های تمرینی تألیفی است. پرسش‌های افزوده‌شده با توضیح پاسخ همراه‌اند و به‌عنوان سؤال رسمی یا نقل‌قول از کتاب درسی معرفی نمی‌شوند.</p><div id="bankStats" class="feedback"></div></div>
+ <div class="panel"><h3 style="margin-top:0">🧠 آزمون‌های ویژه</h3><p class="muted">سؤال‌ها از بانک فعلی پایهٔ انتخاب‌شده ترکیب می‌شوند.</p><div class="row"><button class="btn" id="mixedExam">شروع آزمون جامع ۲۰ سؤالی</button><button class="btn secondary" id="dailyChallenge">شروع چالش روزانه ۱۰ سؤالی</button></div></div>
+ <div class="panel"><h3 style="margin-top:0">🔎 جست‌وجوی سؤال</h3><div class="field"><label>عبارت موردنظر</label><input id="questionSearch" placeholder="مثلاً نیرو، کسر، فعل یا محیط زیست..."></div><div id="questionSearchResults"><div class="empty">برای دیدن سؤال‌ها چیزی جست‌وجو کن.</div></div></div>
+ <div class="panel"><h3 style="margin-top:0">🃏 فلش‌کارت‌های پایهٔ انتخاب‌شده</h3><p class="muted">اول سؤال را بخوان؛ بعد پاسخ و توضیح را نمایش بده.</p><div class="row"><button class="btn secondary" id="shuffleCards">ترتیب تصادفی</button><button class="btn secondary" id="resetCards">از اول</button></div><div id="flashcards"></div></div>
+ <div class="panel"><h3 style="margin-top:0">🔖 سؤال‌های ذخیره‌شده</h3><div id="favoriteList"><div class="empty">هنوز سؤالی ذخیره نکرده‌ای.</div></div></div>
+ <div class="panel"><h3 style="margin-top:0">🏅 نشان‌های پیشرفت</h3><div id="achievementList"></div></div>
+ <div class="panel"><h3 style="margin-top:0">🗒️ دفترچهٔ یادداشت آفلاین</h3><p class="muted">نکته‌ها و خلاصه‌های درسی‌ات را روی همین دستگاه نگه دار.</p><textarea id="studyNotes" class="note-area" placeholder="یادداشت‌های درسی من..."></textarea><div class="row" style="margin-top:8px"><button class="btn" id="saveNotes">ذخیرهٔ یادداشت‌ها</button><button class="btn secondary" id="clearNotes">پاک‌کردن</button></div><small id="notesStatus" class="muted"></small></div>
+ <div class="panel"><h3 style="margin-top:0">🧮 ماشین‌حساب KAUIP</h3><p class="muted">محاسبهٔ چهار عمل اصلی، پرانتز و توان. می‌توانی از اعداد فارسی هم استفاده کنی.</p><div class="field"><label>عبارت ریاضی</label><input id="quickCalcInput" inputmode="decimal" placeholder="مثلاً (۱۲ + ۸) × ۳"></div><div class="row"><button class="btn" id="quickCalcBtn">محاسبه</button><button class="btn secondary" id="calcClear">پاک‌کردن</button></div><div id="quickCalcResult" class="feedback" style="display:none"></div><small class="muted">نمونه: ۲۵٪ × ۸۰ ، (۱۲+۸)×۳ ، ۵^۲</small></div>
+ <div class="panel"><h3 style="margin-top:0">📏 تبدیل واحدهای ساده</h3><p class="muted">تبدیل طول، جرم و زمان بدون اینترنت.</p><div class="field"><label>مقدار</label><input id="unitValue" inputmode="decimal" placeholder="مثلاً ۲۵۰"></div><div class="field"><label>نوع تبدیل</label><select id="unitType"><option value="cm-m">سانتی‌متر به متر</option><option value="m-cm">متر به سانتی‌متر</option><option value="kg-g">کیلوگرم به گرم</option><option value="g-kg">گرم به کیلوگرم</option><option value="min-sec">دقیقه به ثانیه</option><option value="h-min">ساعت به دقیقه</option><option value="km-m">کیلومتر به متر</option><option value="m-km">متر به کیلومتر</option></select></div><button class="btn" id="convertUnit">تبدیل کن</button><div id="unitResult" class="feedback" style="display:none"></div></div>
+ <div class="panel"><h3 style="margin-top:0">🔬 آزمایشگاه ایده و تحقیق · تفکر و پژوهش</h3><p class="muted">چند نمونه موضوع برای پایه‌های هفتم، هشتم و نهم؛ هر نمونه شامل پرسش اصلی، مسیر بررسی و نتیجه‌گیری پیشنهادی است. متن را با مشاهده و منابع واقعی خودت کامل کن.</p><div class="field"><label>پایه</label><select id="researchGrade"><option value="7">هفتم</option><option value="8">هشتم</option><option value="9">نهم</option></select></div><div class="field"><label>موضوع تحقیق</label><select id="researchTopic"></select></div><div id="researchOutput" class="feedback"></div><button class="btn secondary" id="copyResearch">کپی متن تحقیق</button></div>
+ <div class="panel"><h3 style="margin-top:0">📦 انتقال اطلاعات</h3><p class="muted">از اطلاعاتت نسخهٔ پشتیبان بگیر یا فایل پشتیبان قبلی را برگردان.</p><div class="row"><button class="btn secondary" id="exportAllData">خروجی کامل</button><label class="btn secondary" style="text-align:center;cursor:pointer">واردکردن پشتیبان<input id="importDataFile" type="file" accept="application/json" style="display:none"></label></div></div>
+</section>
+
+<section id="notesView" class="view"><button class="back" data-open="tools">← بازگشت به ابزارها</button><div class="section-head"><h2>🗒️ دفترچهٔ یادداشت</h2><span class="pill">آفلاین</span></div><div id="notesMount"></div></section>
+<section id="calculatorView" class="view"><button class="back" data-open="tools">← بازگشت به ابزارها</button><div class="section-head"><h2>🧮 ماشین‌حساب KAUIP</h2></div><div id="calculatorMount"></div></section>
+<section id="converterView" class="view"><button class="back" data-open="tools">← بازگشت به ابزارها</button><div class="section-head"><h2>📏 تبدیل واحد</h2></div><div id="converterMount"></div></section>
+
+<section id="aiView" class="view">
+ <button class="back" data-open="home">← بازگشت به خانه</button>
+ <div class="section-head"><h2>🤖 دستیار هوشمند KAUIP</h2><span class="pill">آفلاین · بدون API</span></div>
+ <div class="panel ai-shell">
+  <div class="ai-notice">✨ دستیار محلی KAUIP بدون اینترنت و API کار می‌کند. می‌تواند از بانک سؤال‌های همین برنامه پاسخ پیدا کند، نکته‌های پایه را توضیح دهد و محاسبات ساده را انجام دهد. پاسخ‌ها محدود به محتوای داخلی برنامه‌اند.</div>
+  <div class="ai-quick">
+   <button data-ai-prompt="کسر چیست؟">📐 کسر چیست؟</button><button data-ai-prompt="فتوسنتز را توضیح بده">🌱 فتوسنتز</button><button data-ai-prompt="چطور بهتر درس بخوانم؟">🎯 روش مطالعه</button><button data-ai-prompt="یک آزمون کوتاه بگیر">🧠 آزمون کوتاه</button>
+  </div>
+  <div id="aiMessages" class="ai-messages" aria-live="polite"><div class="ai-msg bot"><span class="answer-tag">KAUIP OFFLINE</span>سلام! من دستیار آموزشی آفلاین KAUIP هستم. سؤال درسی‌ات را بنویس یا یکی از میانبرها را انتخاب کن. 🌟</div></div>
+  <div id="aiStatus" class="ai-status">آماده‌ام؛ کاملاً آفلاین</div>
+  <div class="ai-compose"><textarea id="aiInput" rows="2" placeholder="مثلاً فتوسنتز چیست؟ یا ۱۲ × ۸"></textarea><button class="btn" id="aiSend">ارسال</button></div>
+  <div class="ai-tools"><button id="aiSaveChat">💾 ذخیرهٔ گفت‌وگو</button><button id="aiClear">🧹 پاک‌کردن گفت‌وگو</button></div>
+ </div>
+</section>
+
+<div class="footer">آموزش نوین · سازنده: رضا بابازاده[KAUIP]<br>یادگیری بهتر، آیندهٔ روشن‌تر</div>
+</div>
+
+<nav class="bottom-nav">
+ <button class="navbtn active" data-view="home"><span>🏠</span>خانه</button>
+ <button class="navbtn" data-view="subjects"><span>📚</span>درس‌ها</button>
+ <button class="navbtn" data-view="tasks"><span>📝</span>تکالیف</button>
+ <button class="navbtn" data-view="planner"><span>🎯</span>برنامه‌ریزی</button>
+ <button class="navbtn" data-view="progress"><span>📊</span>پیشرفت</button><button class="navbtn" data-view="tools"><span>✨</span>ابزارها</button>
+</nav>
+<script>
+
+function mountIndependentTools(){
+ const panels=[...document.querySelectorAll('#toolsView .panel')];
+ const find=(prefix)=>panels.find(p=>p.textContent.trim().startsWith(prefix));
+ const notes=find('🗒️ دفترچهٔ یادداشت آفلاین');
+ const calc=find('🧮 ماشین‌حساب KAUIP');
+ const conv=find('📏 تبدیل واحدهای ساده');
+ if(notes)document.getElementById('notesMount').appendChild(notes);
+ if(calc)document.getElementById('calculatorMount').appendChild(calc);
+ if(conv)document.getElementById('converterMount').appendChild(conv);
+}
+mountIndependentTools();
+
+const subjects=[
+ {id:'math',name:'ریاضی',icon:'📐',color:'purple'},
+ {id:'science',name:'علوم تجربی',icon:'🔬'},
+ {id:'persian',name:'فارسی',icon:'📖'},
+ {id:'writing',name:'نگارش',icon:'✍️'},
+ {id:'arabic',name:'عربی',icon:'🔤'},
+ {id:'english',name:'زبان انگلیسی',icon:'🌐'},
+ {id:'social',name:'مطالعات اجتماعی',icon:'🌍'},
+ {id:'quran',name:'قرآن',icon:'📿'},
+ {id:'religion',name:'پیام‌های آسمان',icon:'🕌'},
+ {id:'thinking',name:'تفکر و سبک زندگی',icon:'💭'},
+ {id:'art',name:'فرهنگ و هنر',icon:'🎨'},
+ {id:'work',name:'کار و فناوری',icon:'🧰'},
+ {id:'defense',name:'آمادگی دفاعی',icon:'🛡️'}
+];
+const questionBank={
+7:[
+['math','کدام عدد بر ۳ بخش‌پذیر است؟',['۱۲۴','۲۳۱','۴۰۱','۵۰۲'],1,'جمع رقم‌های ۲۳۱ برابر ۶ است و ۶ بر ۳ بخش‌پذیر است.'],
+['math','حاصل ۳/۴ + ۱/۴ کدام است؟',['۱/۲','۱','۴/۸','۳/۸'],1,'مخرج‌ها برابرند؛ صورت‌ها را جمع می‌کنیم: ۴/۴ = ۱.'],
+['math','محیط مربع با ضلع ۵ سانتی‌متر چقدر است؟',['۱۰','۱۵','۲۰','۲۵'],2,'محیط مربع برابر ۴ برابر ضلع است: ۴×۵=۲۰.'],
+['math','عدد اول کدام است؟',['۱','۹','۱۳','۲۱'],2,'عدد ۱۳ فقط بر ۱ و خودش بخش‌پذیر است.'],
+['math','اگر x+7=15 باشد، x چند است؟',['۷','۸','۹','۲۲'],1,'از دو طرف معادله ۷ کم می‌کنیم؛ x=۸.'],
+['science','کدام مورد مخلوط ناهمگن است؟',['آب‌نمک','هوا','آب و روغن','آب مقطر'],2,'آب و روغن دو لایهٔ جدا تشکیل می‌دهند.'],
+['science','کدام اندام خون را در بدن به گردش درمی‌آورد؟',['ریه','قلب','معده','کلیه'],1,'قلب با انقباض و انبساط خون را پمپ می‌کند.'],
+['science','تبدیل مایع به گاز چه نام دارد؟',['میعان','انجماد','تبخیر','ذوب'],2,'در تبخیر، مایع به گاز تبدیل می‌شود.'],
+['science','کدام منبع انرژی تجدیدپذیر است؟',['زغال‌سنگ','نفت','گاز طبیعی','باد'],3,'باد با فرایندهای طبیعی دوباره در دسترس قرار می‌گیرد.'],
+['science','وظیفهٔ اصلی ریشهٔ گیاه چیست؟',['ساخت دانه','جذب آب و مواد معدنی','تولید نور','گرده‌افشانی'],1,'ریشه آب و مواد معدنی را جذب و گیاه را ثابت می‌کند.'],
+['persian','هم‌معنی «کوشش» کدام است؟',['تلاش','آرامش','اندوه','شتاب'],0,'کوشش و تلاش معنی نزدیک دارند.'],
+['persian','کدام واژه صفت است؟',['دانش‌آموز','زیبا','دویدن','مدرسه'],1,'«زیبا» ویژگی اسم را بیان می‌کند و صفت است.'],
+['persian','مخالف «آغاز» کدام است؟',['شروع','ابتدا','پایان','ورود'],2,'آغاز در برابر پایان قرار دارد.'],
+['writing','در یک بند خوب، جمله‌ها باید چه رابطه‌ای داشته باشند؟',['بی‌ارتباط باشند','دربارهٔ موضوع مشترک باشند','همه پرسشی باشند','همه یک واژه باشند'],1,'جمله‌های یک بند باید به موضوع اصلی مربوط باشند.'],
+['arabic','معنی «کتاب» چیست؟',['قلم','کتاب','در','خانه'],1,'«کتاب» در عربی و فارسی هم‌ریشه و هم‌معنی است.'],
+['arabic','«أنا» به چه معناست؟',['تو','او','من','ما'],2,'«أنا» ضمیر اول‌شخص مفرد یعنی من است.'],
+['english','معنی “book” چیست؟',['مداد','کتاب','میز','پنجره'],1,'Book یعنی کتاب.'],
+['english','جای خالی را کامل کن: I ___ a student.',['am','is','are','be'],0,'با I از فعل am استفاده می‌کنیم.'],
+['social','کدام مورد از منابع طبیعی است؟',['پلاستیک','نفت','شیشهٔ ساخته‌شده','کاغذ چاپی'],1,'نفت منبع طبیعی است که از زمین استخراج می‌شود.'],
+['social','نقشه برای چه استفاده می‌شود؟',['نمایش سطح زمین','اندازه‌گیری دما','تولید برق','تصفیهٔ آب'],0,'نقشه نمایش ساده‌شده‌ای از تمام یا بخشی از سطح زمین است.'],
+['quran','قرآن کتاب آسمانی کدام دین است؟',['اسلام','مسیحیت','زرتشتی','بودایی'],0,'قرآن کتاب مقدس مسلمانان است.'],
+['religion','کدام مورد از راه‌های سپاسگزاری است؟',['اسراف','استفادهٔ درست از نعمت‌ها','آزار دیگران','بی‌توجهی'],1,'استفادهٔ درست از نعمت‌ها یکی از راه‌های شکرگزاری است.'],
+['thinking','هنگام اختلاف نظر، کدام رفتار مناسب‌تر است؟',['قطع حرف دیگران','گوش‌دادن و گفت‌وگو','تمسخر','ترک همیشگی گفت‌وگو'],1,'گوش‌دادن و گفت‌وگوی محترمانه به حل اختلاف کمک می‌کند.'],
+['work','برای ایمنی هنگام کار با ابزار، چه باید کرد؟',['نادیده‌گرفتن دستورالعمل','استفاده از ابزار مناسب و رعایت نکات ایمنی','عجله‌کردن','کار در محیط تاریک'],1,'رعایت دستورالعمل و استفادهٔ درست از ابزار احتمال آسیب را کم می‌کند.']
+],
+8:[
+['math','حاصل ۲³ چیست؟',['۶','۸','۹','۱۲'],1,'۲ به توان ۳ یعنی ۲×۲×۲=۸.'],
+['math','مختصات نقطه‌ای روی محور x چه ویژگی دارد؟',['x آن صفر است','y آن صفر است','هر دو صفرند','y آن یک است'],1,'روی محور افقی x، مختصات y برابر صفر است.'],
+['math','اگر ۳x=۲۱ باشد، x چند است؟',['۶','۷','۸','۱۸'],1,'دو طرف را بر ۳ تقسیم می‌کنیم؛ x=۷.'],
+['math','مجموع زاویه‌های داخلی مثلث چند درجه است؟',['۹۰','۱۸۰','۲۷۰','۳۶۰'],1,'مجموع زاویه‌های داخلی هر مثلث ۱۸۰ درجه است.'],
+['math','جذر ۸۱ کدام است؟',['۷','۸','۹','۱۰'],2,'۹×۹=۸۱، پس جذر اصلی ۸۱ برابر ۹ است.'],
+['science','واحد اندازه‌گیری نیرو چیست؟',['ژول','وات','نیوتون','متر'],2,'نیرو با واحد نیوتون اندازه‌گیری می‌شود.'],
+['science','ذره‌ای با بار منفی کدام است؟',['پروتون','نوترون','الکترون','هسته'],2,'الکترون بار الکتریکی منفی دارد.'],
+['science','کدام اندامک محل اصلی آزادسازی انرژی در سلول است؟',['میتوکندری','هسته','واکوئل','دیواره'],0,'میتوکندری در فرایند تنفس سلولی نقش اصلی دارد.'],
+['science','برای جداکردن شن از آب کدام روش مناسب است؟',['تقطیر','صاف‌کردن','تبلور','تبخیر کامل'],1,'ذرات شن در صافی می‌مانند و آب عبور می‌کند.'],
+['science','سرعت متوسط چگونه محاسبه می‌شود؟',['زمان ÷ مسافت','مسافت ÷ زمان','جرم × حجم','نیرو ÷ دما'],1,'سرعت متوسط برابر مسافت طی‌شده تقسیم بر زمان است.'],
+['persian','کدام گزینه جملهٔ پرسشی است؟',['امروز هوا خوب است.','کتاب را باز کن.','چه زمانی می‌رسی؟','کاش می‌آمدی.'],2,'جملهٔ پرسشی برای پرسیدن سؤال به کار می‌رود.'],
+['persian','«دانش‌آموزان» از نظر شمار چه نوع اسمی است؟',['مفرد','جمع','مصدر','صفت'],1,'پسوند «ان» در این واژه نشانهٔ جمع است.'],
+['writing','پیش از نوشتن یک متن، کدام کار مفید است؟',['انتخاب موضوع و مرتب‌کردن ایده‌ها','حذف همهٔ نشانه‌ها','نوشتن بدون فکر','تکرار یک جمله'],0,'طرح‌ریزی به نظم و پیوستگی متن کمک می‌کند.'],
+['arabic','معنی «مدرسة» چیست؟',['مدرسه','بیمارستان','بازار','کتابخانه'],0,'«مدرسة» به معنی مدرسه است.'],
+['arabic','«نحن» یعنی چه؟',['من','تو','ما','آن‌ها'],2,'«نحن» ضمیر اول‌شخص جمع است.'],
+['english','گذشتهٔ فعل “go” چیست؟',['goed','went','gone','going'],1,'گذشتهٔ سادهٔ go، واژهٔ بی‌قاعدهٔ went است.'],
+['english','معنی “careful” چیست؟',['بی‌دقت','مراقب','خسته','بلند'],1,'Careful یعنی مراقب یا بااحتیاط.'],
+['social','کدام عامل به فرسایش خاک کمک می‌کند؟',['پوشش گیاهی مناسب','باد و آب جاری','کاشت درخت','بستن راه آب'],1,'باد و آب جاری می‌توانند ذرات خاک را جابه‌جا کنند.'],
+['social','قانون اساسی چه چیزی را مشخص می‌کند؟',['چارچوب اصلی حکومت و حقوق و وظایف','قیمت همهٔ کالاها','آب‌وهوای کشور','برنامهٔ روزانهٔ افراد'],0,'قانون اساسی اصول بنیادین ادارهٔ کشور را تعیین می‌کند.'],
+['quran','هنگام تلاوت قرآن چه رفتاری مناسب است؟',['بی‌احترامی','توجه و احترام','ایجاد مزاحمت','عجله بدون توجه'],1,'توجه و احترام با آداب تلاوت سازگار است.'],
+['religion','در تصمیم‌گیری اخلاقی، کدام روش بهتر است؟',['فکرکردن به پیامدها و مشورت','پیروی کورکورانه از شایعه','تصمیم با عصبانیت','نادیده‌گرفتن حق دیگران'],0,'بررسی پیامدها و مشورت به انتخاب مسئولانه کمک می‌کند.'],
+['thinking','کدام مورد نمونهٔ تفکر نقادانه است؟',['باورکردن هر خبری','بررسی شواهد پیش از پذیرفتن ادعا','انتشار شایعه','قضاوت بدون اطلاعات'],1,'تفکر نقادانه یعنی ارزیابی دلیل‌ها و شواهد.'],
+['work','کدام رمز عبور امن‌تر است؟',['12345678','password','ترکیب طولانی و منحصربه‌فرد','نام کوچک'],2,'رمز طولانی و منحصربه‌فرد سخت‌تر حدس زده می‌شود.']
+],
+9:[
+['math','حاصل (x+3)(x−3) چیست؟',['x²+9','x²−9','x²−6x+9','2x²'],1,'از اتحاد مزدوج استفاده می‌کنیم: (a+b)(a−b)=a²−b².'],
+['math','اگر x²=49 و x مثبت باشد، x چند است؟',['−۷','۰','۷','۱۴'],2,'عدد مثبت با مجذور ۴۹ برابر ۷ است.'],
+['math','شیب خطی که از (۰،۱) و (۲،۵) می‌گذرد چقدر است؟',['۱','۲','۳','۴'],1,'شیب=(۵−۱)/(۲−۰)=۴/۲=۲.'],
+['math','احتمال آمدن عدد زوج در پرتاب تاس سالم چقدر است؟',['۱/۶','۱/۳','۱/۲','۲/۳'],2,'سه نتیجهٔ زوج از شش نتیجه داریم؛ ۳/۶=۱/۲.'],
+['math','وتر مثلث قائم‌الزاویه با ضلع‌های ۳ و ۴ چقدر است؟',['۵','۶','۷','۱۲'],0,'طبق قضیهٔ فیثاغورس: √(۳²+۴²)=√۲۵=۵.'],
+['science','در مدار سری، با قطع یکی از لامپ‌ها چه رخ می‌دهد؟',['بقیه همیشه روشن می‌مانند','مدار قطع می‌شود','جریان بی‌نهایت می‌شود','باتری شارژ می‌شود'],1,'در مدار سری مسیر جریان مشترک است؛ با قطع مسیر همه خاموش می‌شوند.'],
+['science','کدام مورد تغییر شیمیایی است؟',['خردشدن شیشه','ذوب یخ','زنگ‌زدن آهن','بریدن کاغذ'],2,'در زنگ‌زدن مادهٔ جدیدی تشکیل می‌شود.'],
+['science','کدام ساختار اطلاعات وراثتی را حمل می‌کند؟',['کروموزوم','دیوارهٔ سلولی','ریبوزوم تنها','غشای بیرونی'],0,'کروموزوم‌ها DNA و اطلاعات وراثتی را در خود دارند.'],
+['science','در واکنش اسید و باز معمولاً چه فرایندی رخ می‌دهد؟',['خنثی‌شدن','انجماد همیشگی','تبخیر فلز','افزایش جرم به صفر'],0,'واکنش اسید و باز می‌تواند نمک و آب تولید کند.'],
+['science','کدام مورد به کاهش مصرف انرژی کمک می‌کند؟',['روشن‌گذاشتن چراغ‌ها','استفاده از لامپ کم‌مصرف','بازگذاشتن یخچال','استفادهٔ بی‌رویه از وسایل'],1,'لامپ‌های کم‌مصرف برای نور مشابه انرژی کمتری مصرف می‌کنند.'],
+['persian','در جملهٔ «دانش‌آموز کتاب را خواند»، نهاد کدام است؟',['کتاب','را','دانش‌آموز','خواند'],2,'کسی که کار را انجام داده، «دانش‌آموز» است.'],
+['persian','کدام گزینه آرایهٔ تشبیه دارد؟',['او مانند شیر شجاع است.','در را بست.','باران بارید.','کتاب روی میز است.'],0,'واژهٔ «مانند» نشانهٔ آشکار تشبیه است.'],
+['writing','کدام مورد برای استدلال قوی ضروری است؟',['دلیل و شواهد مرتبط','تکرار ادعا','توهین به مخالف','تغییر موضوع'],0,'استدلال باید بر دلیل و شواهد مرتبط تکیه کند.'],
+['arabic','معنی «الصدق» چیست؟',['راستی','دروغ','دوستی','سفر'],0,'«الصدق» به معنی راست‌گویی و صداقت است.'],
+['arabic','کدام ضمیر به معنی «آن‌ها» است؟',['أنا','أنتَ','هو','هم'],3,'«هم» ضمیر جمع مذکر غایب است.'],
+['english','کدام جمله در زمان حال کامل است؟',['I went yesterday.','I have finished my work.','I am reading now.','I will go tomorrow.'],1,'ساختار حال کامل: have/has + قسمت سوم فعل.'],
+['english','معنی “environment” چیست؟',['محیط زیست','آزمایش','تکلیف','مسابقه'],0,'Environment به معنی محیط یا محیط زیست است.'],
+['social','کدام مورد نمونهٔ مشارکت مدنی است؟',['بی‌توجهی به قوانین','شرکت مسئولانه در امور اجتماعی','پخش اطلاعات نادرست','تخریب اموال عمومی'],1,'مشارکت مدنی یعنی همکاری مسئولانه در جامعه.'],
+['social','چرا تنوع زیستی اهمیت دارد؟',['به پایداری اکوسیستم کمک می‌کند','همهٔ گونه‌ها را حذف می‌کند','آلودگی را ضروری می‌کند','منابع را نامحدود می‌کند'],0,'تنوع زیستی به تعادل و تاب‌آوری اکوسیستم‌ها کمک می‌کند.'],
+['quran','یکی از پیام‌های اخلاقی مشترک در آموزه‌های دینی چیست؟',['عدالت و نیکوکاری','تمسخر دیگران','اسراف','بی‌توجهی به نیازمندان'],0,'عدالت و نیکوکاری از ارزش‌های مهم اخلاقی هستند.'],
+['religion','در مواجهه با خبر مشکوک، چه کار درست‌تر است؟',['بازنشر فوری','بررسی منبع و صحت خبر','تغییر متن و انتشار','اعتماد صرف به تیتر'],1,'بررسی منبع و شواهد از گسترش اطلاعات نادرست جلوگیری می‌کند.'],
+['thinking','برای حل مسئلهٔ پیچیده، اولین قدم مناسب چیست؟',['تعریف دقیق مسئله','انتخاب پاسخ تصادفی','نادیده‌گرفتن اطلاعات','سرزنش دیگران'],0,'تعریف درست مسئله، مسیر یافتن راه‌حل را روشن می‌کند.'],
+['defense','در هنگام زلزله داخل ساختمان، اقدام عمومی مناسب چیست؟',['استفاده از آسانسور','پناه‌گرفتن در محل امن و محافظت از سر','دویدن به سمت پنجره','روشن‌کردن شعله'],1,'در زمان لرزش، پناه‌گیری و محافظت از سر و گردن اهمیت دارد.']
+]
+};
+const faNums=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+const kauipExtraQuestions = {"7": {"math": [["حاصل ۲٫۵ + ۱٫۷۵ کدام است؟", ["۳٫۲۵", "۴٫۲۵", "۴٫۷۵", "۵٫۲۵"], 1, "برای جمع، رقم‌های هم‌ارزش را زیر هم قرار می‌دهیم: ۲٫۵۰ + ۱٫۷۵ = ۴٫۲۵."], ["کدام کسر با ۲/۳ برابر است؟", ["۳/۲", "۴/۶", "۲/۶", "۳/۴"], 1, "صورت و مخرج ۲/۳ را در ۲ ضرب می‌کنیم و به ۴/۶ می‌رسیم."], ["اگر محیط مستطیل ۲۶ و طول آن ۸ باشد، عرض چند است؟", ["۴", "۵", "۶", "۷"], 1, "۲×(طول+عرض)=۲۶، پس طول و عرض ۱۳ می‌شود و عرض ۵ است."], ["کدام عدد صحیح کوچک‌تر است؟", ["−۲", "۰", "۳", "−۱"], 0, "روی محور اعداد، هرچه به سمت چپ برویم عدد کوچک‌تر می‌شود؛ −۲ از بقیه کوچک‌تر است."]], "science": [["کدام گزینه یک تغییر شیمیایی است؟", ["خردشدن شیشه", "ذوب یخ", "زنگ‌زدن آهن", "حل‌شدن شکر"], 2, "در زنگ‌زدن، ماده‌های تازه‌ای تشکیل می‌شوند؛ بنابراین تغییر شیمیایی است."], ["کدام بخش گیاه بیشتر در جذب آب نقش دارد؟", ["گلبرگ", "تار کشنده", "میوه", "دانه"], 1, "تارهای کشنده سطح تماس ریشه با خاک را افزایش می‌دهند."], ["برای اندازه‌گیری جرم از کدام ابزار استفاده می‌شود؟", ["دماسنج", "ترازو", "نیروسنج", "خط‌کش"], 1, "جرم را با ترازو اندازه‌گیری می‌کنند."], ["کدام مورد رسانای خوب برق است؟", ["چوب خشک", "پلاستیک", "مس", "لاستیک"], 2, "مس فلزی رساناست و در سیم‌های برق کاربرد دارد."]], "persian": [["در جملهٔ «دانش‌آموز کوشا موفق شد»، هستهٔ گروه اسمی «دانش‌آموز کوشا» چیست؟", ["کوشا", "موفق", "دانش‌آموز", "شد"], 2, "هسته واژهٔ اصلی گروه اسمی است و صفت «کوشا» آن را توضیح می‌دهد."], ["کدام گزینه فعل گذشته دارد؟", ["می‌نویسم", "خواهی رفت", "دیدم", "برو"], 2, "«دیدم» انجام کار در زمان گذشته را نشان می‌دهد."], ["مفهوم ضرب‌المثل «نابرده رنج، گنج میسر نمی‌شود» چیست؟", ["موفقیت بدون تلاش", "اهمیت کوشش", "شتاب‌زدگی", "تنهایی"], 1, "این ضرب‌المثل بر تلاش و پشتکار برای رسیدن به نتیجه تأکید دارد."], ["کدام واژه هم‌خانوادهٔ «علم» است؟", ["عالم", "قلم", "سلام", "علیم؟"], 0, "«عالم» از خانوادهٔ واژگانی علم است."]], "arabic": [["معنی «هذا» چیست؟", ["این (مذکر)", "آن (مؤنث)", "من", "آن‌ها"], 0, "«هذا» اسم اشاره برای مفرد مذکر نزدیک است."], ["جمع «طالب» کدام است؟", ["طالبة", "طلاب", "کتاب", "مدرسة"], 1, "«طلاب» جمع مکسر واژهٔ طالب است."], ["معنی «باب» در عربی چیست؟", ["خانه", "در", "کتاب", "دوست"], 1, "«باب» به معنی در یا دروازه است."], ["کدام ضمیر به معنی «تو» برای مخاطب مذکر است؟", ["أنا", "نحن", "أنتَ", "هو"], 2, "«أنتَ» ضمیر دوم‌شخص مفرد مذکر است."]], "english": [["Choose the correct word: She ___ my friend.", ["am", "is", "are", "be"], 1, "برای سوم‌شخص مفرد یعنی she از فعل is استفاده می‌کنیم."], ["What is the plural of “box”?", ["boxs", "boxes", "boxies", "box"], 1, "برای بسیاری از اسم‌هایی که به x ختم می‌شوند، es اضافه می‌کنیم."], ["Which word is an adjective?", ["quickly", "beautiful", "run", "teacher"], 1, "Beautiful ویژگی یک اسم را بیان می‌کند؛ پس صفت است."], ["Choose the opposite of “old”.", ["young", "long", "small", "slow"], 0, "متضاد old در معنی سن، young است."]], "social": [["کدام خط فرضی زمین را به نیم‌کرهٔ شمالی و جنوبی تقسیم می‌کند؟", ["نصف‌النهار مبدأ", "مدار رأس‌السرطان", "خط استوا", "مدار قطبی"], 2, "خط استوا زمین را به دو نیم‌کرهٔ شمالی و جنوبی تقسیم می‌کند."], ["مقیاس نقشه چه چیزی را نشان می‌دهد؟", ["جهت باد", "رابطهٔ فاصلهٔ نقشه و واقعیت", "ارتفاع ابرها", "جمعیت شهر"], 1, "مقیاس نسبت فاصله روی نقشه به فاصلهٔ واقعی را بیان می‌کند."], ["کدام مورد نمونهٔ همکاری اجتماعی است؟", ["بی‌توجهی به قانون", "کمک داوطلبانه به پاکیزگی محله", "تخریب اموال عمومی", "پخش شایعه"], 1, "همکاری داوطلبانه برای منفعت عمومی نمونه‌ای از مشارکت اجتماعی است."], ["کدام منبع طبیعی تجدیدناپذیر است؟", ["نور خورشید", "باد", "نفت", "جریان آب"], 2, "نفت در مقیاس زمانی زندگی انسان به‌آسانی جایگزین نمی‌شود."]]}, "8": {"math": [["حاصل ۳² + ۴² کدام است؟", ["۱۲", "۲۵", "۴۹", "۷"], 1, "۳² برابر ۹ و ۴² برابر ۱۶ است؛ مجموع آن‌ها ۲۵ می‌شود."], ["اگر y=۲x و x=۵ باشد، y چند است؟", ["۵", "۷", "۱۰", "۲۵"], 2, "به‌جای x عدد ۵ قرار می‌دهیم: y=۲×۵=۱۰."], ["کدام عدد گویاست؟", ["√۲", "π", "−۳/۴", "√۵"], 2, "عدد گویا را می‌توان به صورت نسبت دو عدد صحیح با مخرج ناصفر نوشت."], ["مساحت مثلثی با قاعدهٔ ۱۰ و ارتفاع ۶ چقدر است؟", ["۱۶", "۳۰", "۶۰", "۱۲۰"], 1, "مساحت مثلث برابر نصف حاصل‌ضرب قاعده در ارتفاع است: ۱۰×۶÷۲=۳۰."]], "science": [["در مدار الکتریکی ساده، کلید چه کاری انجام می‌دهد؟", ["تولید انرژی", "قطع و وصل جریان", "افزایش جرم", "تبدیل نور به صدا"], 1, "کلید با باز و بسته‌کردن مدار، عبور جریان را کنترل می‌کند."], ["کدام گزینه نمونه‌ای از واکنش شیمیایی است؟", ["پاره‌شدن کاغذ", "سوختن چوب", "خردشدن قند", "تبخیر آب"], 1, "در سوختن چوب مواد جدیدی مانند گازها و خاکستر تشکیل می‌شوند."], ["کدام ساختار اطلاعات وراثتی سلول را نگهداری می‌کند؟", ["غشای سلول", "DNA", "دیوارهٔ سلولی", "واکوئل"], 1, "اطلاعات وراثتی در مولکول DNA ذخیره می‌شود."], ["فشار با کدام رابطه محاسبه می‌شود؟", ["نیرو ÷ سطح", "جرم × حجم", "مسافت ÷ زمان", "کار ÷ زمان"], 0, "فشار برابر نیروی عمودی وارد بر سطح تقسیم بر مساحت آن سطح است."]], "persian": [["در جملهٔ «ابرها آرام‌آرام می‌گریستند» کدام آرایه دیده می‌شود؟", ["تشخیص", "تضاد", "واج‌آرایی", "اغراق عددی"], 0, "گریستن به ابر نسبت داده شده که ویژگی انسانی است؛ این آرایه تشخیص است."], ["کدام گزینه یک جملهٔ مرکب است؟", ["باران بارید.", "کتاب را خواندم و یادداشت برداشتم.", "آسمان آبی است.", "او خندید."], 1, "این جمله دو فعل دارد و از دو بخش وابسته به هم ساخته شده است."], ["نقش واژهٔ «به مدرسه» در جملهٔ «علی به مدرسه رفت» چیست؟", ["نهاد", "مفعول", "متمم", "مسند"], 2, "گروه حرف اضافه‌ای «به مدرسه» متمم فعل رفتن است."], ["کدام واژه از نظر املایی درست است؟", ["مسعولیت", "مسئولیت", "مسئولیتت", "مسولیت"], 1, "املای معیار این واژه «مسئولیت» است."]], "arabic": [["معنی «یذهبون» کدام است؟", ["می‌روم", "می‌روند", "می‌روی", "رفتند"], 1, "پسوند «ون» در این ساخت، نشانهٔ جمع مذکر غایب است."], ["مفرد «کتب» چیست؟", ["کاتب", "کتاب", "مکتب", "کتابی"], 1, "«کتب» جمع مکسر و مفرد آن «کتاب» است."], ["معنی «قریب» چیست؟", ["دور", "نزدیک", "زیبا", "بزرگ"], 1, "«قریب» به معنی نزدیک است."], ["کدام واژه فعل است؟", ["مدرسة", "جمیل", "یقرأ", "قلم"], 2, "«یقرأ» به معنی می‌خواند است و فعل مضارع محسوب می‌شود."]], "english": [["Choose the correct past form: They ___ football yesterday.", ["play", "plays", "played", "playing"], 2, "با yesterday معمولاً از گذشتهٔ ساده استفاده می‌کنیم؛ شکل گذشتهٔ play برابر played است."], ["Which sentence is a question?", ["She is happy.", "Are you ready?", "I am ready.", "They are here."], 1, "در پرسش بله/خیر با فعل be، فعل پیش از فاعل می‌آید."], ["What does “borrow” mean?", ["قرض‌گرفتن", "قرض‌دادن", "خریدن", "فروختن"], 0, "Borrow یعنی چیزی را برای مدتی از کسی گرفتن."], ["Choose the correct comparative: This book is ___ than that one.", ["interesting", "more interesting", "most interesting", "interest"], 1, "برای صفت‌های بلند معمولاً more را پیش از صفت می‌آوریم."]], "social": [["کدام عامل در شکل‌گیری آب‌وهوای یک منطقه مؤثر است؟", ["عرض جغرافیایی", "رنگ ساختمان‌ها", "تعداد خودروهای یک خیابان", "نام شهر"], 0, "عرض جغرافیایی بر زاویه تابش خورشید و در نتیجه بر دما اثر می‌گذارد."], ["مهاجرت یعنی چه؟", ["تغییر شغل روزانه", "جابه‌جایی محل زندگی", "افزایش بارندگی", "تغییر فصل"], 1, "مهاجرت جابه‌جایی افراد از یک محل به محل دیگر برای زندگی است."], ["چرا وجود قانون در جامعه ضروری است؟", ["برای حذف همکاری", "برای نظم و حمایت از حقوق افراد", "برای جلوگیری از آموزش", "برای محدودکردن همهٔ ارتباط‌ها"], 1, "قانون به تنظیم روابط اجتماعی و حفظ حقوق افراد کمک می‌کند."], ["کدام مورد از پیامدهای مصرف بی‌رویهٔ منابع است؟", ["پایداری بیشتر", "کاهش فشار بر طبیعت", "کمبود منابع و آسیب محیطی", "افزایش تنوع زیستی"], 2, "مصرف بی‌رویه می‌تواند منابع را کاهش دهد و به محیط زیست آسیب بزند."]]}, "9": {"math": [["شیب خطی که از نقاط (۰،۲) و (۲،۶) می‌گذرد چقدر است؟", ["۱", "۲", "۳", "۴"], 1, "شیب برابر تغییر y تقسیم بر تغییر x است: (۶−۲)÷(۲−۰)=۲."], ["حاصل تجزیهٔ x²−۹ کدام است؟", ["(x−۹)(x+۱)", "(x−۳)(x+۳)", "(x−۳)²", "(x+۹)²"], 1, "این عبارت تفاضل دو مربع است: x²−۳²=(x−۳)(x+۳)."], ["احتمال آمدن عدد زوج در پرتاب یک تاس سالم چقدر است؟", ["۱/۶", "۱/۳", "۱/۲", "۲/۳"], 2, "سه حالت زوج از شش حالت ممکن وجود دارد؛ پس احتمال ۳/۶ یا ۱/۲ است."], ["اگر دو زاویهٔ مجاور روی یک خط راست باشند و یکی ۶۵ درجه باشد، دیگری چند درجه است؟", ["۶۵", "۱۱۵", "۱۲۵", "۱۸۰"], 1, "مجموع زاویه‌های مجاور روی خط راست ۱۸۰ درجه است؛ ۱۸۰−۶۵=۱۱۵."]], "science": [["در واکنش اسید و باز معمولاً چه موادی تولید می‌شوند؟", ["نمک و آب", "فقط اکسیژن", "فلز و کربن", "قند و آب"], 0, "در واکنش خنثی‌شدن اسید و باز، معمولاً نمک و آب تولید می‌شود."], ["کدام عامل سرعت حل‌شدن یک جامد در آب را معمولاً افزایش می‌دهد؟", ["درشت‌ترکردن ذرات", "هم‌زدن", "کاهش تماس", "ساکن‌گذاشتن در همهٔ شرایط"], 1, "هم‌زدن تماس حل‌شونده و حلال را بیشتر می‌کند و معمولاً سرعت حل‌شدن را افزایش می‌دهد."], ["نقش گلبول‌های قرمز چیست؟", ["دفاع اختصاصی", "انتقال اکسیژن", "تولید هورمون", "هضم غذا"], 1, "هموگلوبین موجود در گلبول قرمز به حمل اکسیژن کمک می‌کند."], ["کدام گزینه نمونهٔ منبع انرژی پاک و تجدیدپذیر است؟", ["زغال‌سنگ", "گازوئیل", "انرژی خورشیدی", "نفت خام"], 2, "انرژی خورشیدی از تابش خورشید به دست می‌آید و در مقیاس انسانی تجدیدپذیر است."]], "persian": [["در عبارت «دریای غم» چه نوع ترکیبی دیده می‌شود؟", ["اضافهٔ تشبیهی", "تضاد", "واج‌آرایی", "کنایهٔ عددی"], 0, "غم به دریا مانند شده و ترکیب، معنای گستردگی و فراوانی غم را القا می‌کند."], ["کدام گزینه از ویژگی‌های یک استدلال معتبر است؟", ["تکیه بر شایعه", "داشتن دلیل مرتبط و شواهد", "تکرار ادعا", "حمله به گوینده"], 1, "استدلال معتبر باید بر دلیل‌های مرتبط و شواهد قابل بررسی تکیه کند."], ["کدام جمله از نظر نشانه‌گذاری درست‌تر است؟", ["مادر گفت «آماده‌ای؟»", "مادر گفت، آماده‌ای؟", "مادر گفت آماده‌ای،؟", "مادر گفت: آماده‌ای؟"], 3, "برای آوردن گفتار مستقیم پس از فعل گفتن می‌توان از دونقطه و سپس گیومه استفاده کرد؛ در این گزینه دونقطه درست آمده است."], ["کدام گزینه فعل مجهول دارد؟", ["دانش‌آموز پاسخ را نوشت.", "پاسخ نوشته شد.", "او کتاب می‌خواند.", "باران بارید."], 1, "در «نوشته شد» انجام‌دهنده در جمله نیامده و ساخت مجهول است."]], "arabic": [["معنی «لن أذهب» چیست؟", ["نرفتم", "هرگز نخواهم رفت", "می‌روم", "برو"], 1, "«لن» بر نفی آینده دلالت می‌کند؛ «لن أذهب» یعنی نخواهم رفت."], ["مترادف «سریع» کدام است؟", ["بطیء", "عاجل", "بعید", "صغیر"], 1, "«عاجل» در این کاربرد به معنی فوری و شتابان است."], ["کدام گزینه ضمیر جمع متکلم است؟", ["أنا", "أنتَ", "نحن", "هو"], 2, "«نحن» یعنی ما و ضمیر اول‌شخص جمع است."], ["معنی «مفتاح» چیست؟", ["کلید", "پنجره", "دفتر", "خیابان"], 0, "«مفتاح» به معنی کلید است."]], "english": [["Choose the correct conditional: If it rains, we ___ at home.", ["stay", "stays", "stayed", "staying"], 0, "در شرطی نوع اول، در بخش نتیجه معمولاً از حال ساده برای بیان نتیجهٔ ممکن استفاده می‌شود."], ["What is the passive form of “They built the bridge”?", ["The bridge built them.", "The bridge was built.", "The bridge is building.", "They were built."], 1, "مفعول جمله به جایگاه فاعل می‌آید و گذشتهٔ فعل be همراه قسمت سوم فعل به کار می‌رود."], ["Choose the correct word: I have lived here ___ 2020.", ["for", "since", "during", "from"], 1, "Since برای نقطهٔ شروع زمان به کار می‌رود؛ 2020 یک زمان مشخص است."], ["Which word is closest in meaning to “protect”?", ["damage", "guard", "forget", "divide"], 1, "Guard در معنی مراقبت و محافظت به protect نزدیک است."]], "social": [["تورم به چه معناست؟", ["کاهش عمومی قیمت‌ها", "افزایش پایدار سطح عمومی قیمت‌ها", "افزایش بارندگی", "کاهش جمعیت"], 1, "تورم به افزایش سطح عمومی قیمت کالاها و خدمات در طول زمان گفته می‌شود."], ["کدام عامل به توسعهٔ پایدار کمک می‌کند؟", ["مصرف بی‌رویه", "نادیده‌گرفتن نسل آینده", "استفادهٔ مسئولانه از منابع", "تخریب زیست‌بوم"], 2, "توسعهٔ پایدار نیازهای امروز را با حفظ امکان تأمین نیازهای نسل‌های آینده در نظر می‌گیرد."], ["چرا مشارکت شهروندان در جامعه اهمیت دارد؟", ["کاهش مسئولیت‌پذیری", "کمک به تصمیم‌گیری و حل مسائل عمومی", "جلوگیری از گفت‌وگو", "بی‌اثرکردن قانون"], 1, "مشارکت آگاهانه می‌تواند کیفیت تصمیم‌ها و حل مسائل عمومی را بهبود دهد."], ["کدام مورد نمونهٔ منبع دست‌اول تاریخی است؟", ["تحلیل امروزی یک پژوهشگر", "سند یا نامهٔ نوشته‌شده در همان دوره", "کتاب درسی جدید", "خلاصهٔ یک وبلاگ"], 1, "سند هم‌زمان با رویداد می‌تواند منبع دست‌اول باشد؛ البته باید اعتبار و زمینهٔ آن بررسی شود."]]}};
+
+for (const g of [7,8,9]) {
+  for (const [sid, rows] of Object.entries(kauipExtraQuestions[g])) {
+    for (const row of rows) questionBank[g].push([sid, row[0], row[1], row[2], row[3] + ' · تمرین تألیفی KAUIP']);
+  }
+}
+
+const gradeNames={7:'هفتم',8:'هشتم',9:'نهم'};
+let state={grade:7,theme:'light',tasks:[],exams:[],results:[],goal:{},dailyMinutes:0,favorites:[],flashcardSeen:0,notes:'',savedChat:[]};
+try{const saved=JSON.parse(localStorage.getItem('kauipAcademyV3')||localStorage.getItem('kauipStudyApp')||'null');if(saved)state={...state,...saved};if(!Array.isArray(state.favorites))state.favorites=[];if(typeof state.notes!=='string')state.notes='';if(!Array.isArray(state.savedChat))state.savedChat=[]}catch(e){}
+let activeQuiz=null,timerSeconds=1500,timerInterval=null,timerRunning=false;
+function save(){localStorage.setItem('kauipAcademyV3',JSON.stringify(state));renderStats();renderTasks();renderExams();renderResults();renderGoal();renderToday();renderAchievements()}
+function applyTheme(){document.documentElement.dataset.theme=state.theme;document.getElementById('themeBtn').textContent=state.theme==='dark'?'☀️':'🌙'}
+function openView(name){document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));const target=document.getElementById(name+'View');if(target)target.classList.add('active');document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.view===name));if(name==='subjects')renderSubjects();if(name==='tasks')renderTasks();if(name==='exams')renderExams();if(name==='progress')renderResults();if(name==='tools'){renderQuestionSearch();renderFlashcards();renderFavorites();renderAchievements()}window.scrollTo(0,0)}
+function setGrade(g){state.grade=Number(g);document.querySelectorAll('.grade').forEach(b=>b.classList.toggle('active',Number(b.dataset.grade)===state.grade));document.getElementById('gradeTitle').textContent=gradeNames[state.grade];document.querySelectorAll('.gradeLabel').forEach(el=>el.textContent=gradeNames[state.grade]);flashcardOrder=[];renderHomeSubjects();fillSubjectSelects();renderToday();save();if(document.getElementById('toolsView')?.classList.contains('active')){renderQuestionSearch();renderFlashcards();renderFavorites();renderAchievements()}}
+function subjectCard(s){return `<button class="subject-card" data-subject="${s.id}"><div class="subject-icon">${s.icon}</div><div><b>${s.name}</b><small>${faNums(questionBank[state.grade].filter(q=>q[0]===s.id).length)} سؤال تمرینی</small></div></button>`}
+function renderHomeSubjects(){document.getElementById('homeSubjects').innerHTML=subjects.slice(0,9).map(subjectCard).join('');}
+function renderSubjects(){const q=(document.getElementById('subjectSearch').value||'').trim();document.getElementById('allSubjects').innerHTML=subjects.filter(s=>s.name.includes(q)).map(subjectCard).join('')}
+function fillSubjectSelects(){const opts=subjects.map(s=>`<option value="${s.id}">${s.name}</option>`).join('');['taskSubject','examSubject'].forEach(id=>document.getElementById(id).innerHTML=opts)}
+function openQuiz(subjectId){const s=subjects.find(x=>x.id===subjectId);let qs=questionBank[state.grade].filter(q=>q[0]===subjectId);if(!qs.length){alert('برای این درس هنوز سؤال تمرینی اضافه نشده است. در نسخه‌های بعدی بانک سؤال کامل‌تر می‌شود.');return}qs=[...qs].sort(()=>Math.random()-.5);activeQuiz={subject:s,qs,index:0,correct:0,answered:false};document.getElementById('quizTitle').textContent=s.name+' · پایهٔ '+gradeNames[state.grade];openView('quiz');renderQuestion()}
+function renderQuestion(){const z=activeQuiz,q=z.qs[z.index];z.answered=false;document.getElementById('quizCounter').textContent=`سؤال ${faNums(z.index+1)} از ${faNums(z.qs.length)}`;document.getElementById('quizProgress').style.width=(z.index/z.qs.length*100)+'%';document.getElementById('quizBody').innerHTML=`<div class="quiz-question">${q[1]}</div><div id="options">${q[2].map((o,i)=>`<button class="option" data-opt="${i}">${faNums(i+1)}. ${o}</button>`).join('')}</div><div id="feedback"></div><div class="row" style="margin-top:10px"><button class="btn secondary" id="favoriteQuestion">🔖 ذخیرهٔ سؤال</button><button class="btn" id="nextQuestion" style="display:none">سؤال بعدی ←</button></div>`;const favKey=questionKey(state.grade,q);const favBtn=document.getElementById('favoriteQuestion');favBtn.textContent=state.favorites.includes(favKey)?'★ حذف از ذخیره‌شده‌ها':'🔖 ذخیرهٔ سؤال';favBtn.onclick=()=>{if(state.favorites.includes(favKey)){state.favorites=state.favorites.filter(x=>x!==favKey)}else{state.favorites.push(favKey)}save();favBtn.textContent=state.favorites.includes(favKey)?'★ حذف از ذخیره‌شده‌ها':'🔖 ذخیرهٔ سؤال';renderFavorites()};document.querySelectorAll('[data-opt]').forEach(b=>b.onclick=()=>answer(Number(b.dataset.opt)));document.getElementById('nextQuestion').onclick=nextQuestion}
+function answer(i){if(activeQuiz.answered)return;activeQuiz.answered=true;const q=activeQuiz.qs[activeQuiz.index],correct=i===q[3];if(correct)activeQuiz.correct++;document.querySelectorAll('[data-opt]').forEach(b=>{b.disabled=true;if(Number(b.dataset.opt)===q[3])b.classList.add('correct');else if(Number(b.dataset.opt)===i)b.classList.add('wrong')});document.getElementById('feedback').innerHTML=`<div class="feedback"><b>${correct?'آفرین! پاسخ درست است 🎉':'اشکالی ندارد؛ پاسخ درست مشخص شد.'}</b><br>${q[4]}</div>`;const btn=document.getElementById('nextQuestion');btn.style.display='block';btn.textContent=activeQuiz.index===activeQuiz.qs.length-1?'ثبت نتیجه':'سؤال بعدی ←';}
+function nextQuestion(){if(!activeQuiz.answered)return;if(activeQuiz.index<activeQuiz.qs.length-1){activeQuiz.index++;renderQuestion()}else{const z=activeQuiz;const total=z.qs.length;state.results.unshift({date:new Date().toISOString(),grade:state.grade,subject:z.subject.name,total,correct:z.correct,accuracy:Math.round(z.correct/total*100)});state.results=state.results.slice(0,100);save();document.getElementById('quizProgress').style.width='100%';document.getElementById('quizBody').innerHTML=`<div class="empty" style="font-size:18px">🎉 آزمون تمام شد!<h2>${faNums(Math.round(z.correct/total*100))}٪</h2><p>از ${faNums(total)} سؤال، ${faNums(z.correct)} پاسخ صحیح دادی.</p><button class="btn" id="retryQuiz">آزمون دوباره</button> <button class="btn secondary" id="toProgress">دیدن پیشرفت</button></div>`;document.getElementById('retryQuiz').onclick=()=>{if(z.customMode==='single'){activeQuiz={...z,index:0,correct:0,answered:false};openView('quiz');renderQuestion()}else if(z.customMode){startCustomQuiz(z.customMode)}else{openQuiz(z.subject.id)}};document.getElementById('toProgress').onclick=()=>openView('progress');activeQuiz=null}}
+function renderStats(){const open=state.tasks.filter(t=>!t.done).length,today=new Date().toISOString().slice(0,10),ex=state.exams.filter(e=>e.date>=today).length;document.getElementById('statTasks').textContent=faNums(open);document.getElementById('statExams').textContent=faNums(ex);document.getElementById('statQuizzes').textContent=faNums(state.results.length);const avg=state.results.length?Math.round(state.results.reduce((a,r)=>a+r.accuracy,0)/state.results.length):null;document.getElementById('statAccuracy').textContent=avg===null?'—':faNums(avg)+'٪';document.getElementById('progressTotal').textContent=faNums(state.results.length);document.getElementById('progressCorrect').textContent=faNums(state.results.reduce((a,r)=>a+r.correct,0));document.getElementById('progressAccuracy').textContent=avg===null?'—':faNums(avg)+'٪';document.getElementById('progressTasks').textContent=faNums(state.tasks.filter(t=>t.done).length)}
+function renderTasks(){const el=document.getElementById('taskList');if(!el)return;const filter=document.getElementById('taskFilter').value;let ts=[...state.tasks].sort((a,b)=>(a.date||'9999').localeCompare(b.date||'9999'));if(filter==='open')ts=ts.filter(t=>!t.done);if(filter==='done')ts=ts.filter(t=>t.done);el.innerHTML=ts.length?ts.map(t=>`<div class="item ${t.done?'done':''}"><div><div class="item-title">${escapeHtml(t.title)}</div><small>${escapeHtml(subjects.find(s=>s.id===t.subject)?.name||'درس')} · ${t.date?faNums(t.date):'بدون تاریخ'}${t.note?' · '+escapeHtml(t.note):''}</small></div><div class="row" style="flex:0 0 auto"><button class="tiny" data-task-toggle="${t.id}">${t.done?'برگرداندن':'انجام شد'}</button><button class="tiny" data-task-delete="${t.id}">حذف</button></div></div>`).join(''):'<div class="empty">هنوز تکلیفی ثبت نکرده‌ای.</div>';el.querySelectorAll('[data-task-toggle]').forEach(b=>b.onclick=()=>{const t=state.tasks.find(x=>x.id===b.dataset.taskToggle);t.done=!t.done;save()});el.querySelectorAll('[data-task-delete]').forEach(b=>b.onclick=()=>{state.tasks=state.tasks.filter(x=>x.id!==b.dataset.taskDelete);save()})}
+function renderExams(){const el=document.getElementById('examList');if(!el)return;const ex=[...state.exams].sort((a,b)=>a.date.localeCompare(b.date));el.innerHTML=ex.length?ex.map(e=>`<div class="item"><div><div class="item-title">${escapeHtml(subjects.find(s=>s.id===e.subject)?.name||'درس')}</div><small>${faNums(e.date)} · ${escapeHtml(e.topics||'مباحث مشخص نشده')}</small></div><button class="tiny" data-exam-delete="${e.id}">حذف</button></div>`).join(''):'<div class="empty">هنوز امتحانی ثبت نکرده‌ای.</div>';el.querySelectorAll('[data-exam-delete]').forEach(b=>b.onclick=()=>{state.exams=state.exams.filter(x=>x.id!==b.dataset.examDelete);save()})}
+function renderResults(){const el=document.getElementById('resultList');if(!el)return;el.innerHTML=state.results.length?state.results.slice(0,20).map(r=>`<div class="item"><div><div class="item-title">${escapeHtml(r.subject)} <span class="pill">پایه ${gradeNames[r.grade]}</span></div><small>${new Date(r.date).toLocaleDateString('fa-IR')} · ${faNums(r.correct)} از ${faNums(r.total)} پاسخ صحیح</small></div><b>${faNums(r.accuracy)}٪</b></div>`).join(''):'<div class="empty">هنوز آزمونی انجام نداده‌ای؛ از بخش درس‌ها شروع کن.</div>'}
+function renderGoal(){const el=document.getElementById('goalDisplay');if(!el)return;const g=state.goal[new Date().toISOString().slice(0,10)];el.innerHTML=g?`<div class="feedback">هدف امروز: <b>${escapeHtml(g.text)}</b>${g.minutes?' · '+faNums(g.minutes)+' دقیقه':''}</div>`:'<p class="muted">هنوز هدفی برای امروز ثبت نشده.</p>'}
+function renderToday(){const el=document.getElementById('todaySummary');if(!el)return;const today=new Date().toISOString().slice(0,10);const tasks=state.tasks.filter(t=>!t.done&&t.date===today);const exams=state.exams.filter(e=>e.date>=today).sort((a,b)=>a.date.localeCompare(b.date)).slice(0,2);let out='';if(tasks.length){out+='<b>📝 تکالیف امروز</b>'+tasks.map(t=>'<div class="item"><div>'+escapeHtml(t.title)+'<small>'+escapeHtml(subjects.find(s=>s.id===t.subject)?.name||'')+'</small></div></div>').join('')}else{out+='<p class="muted">تکلیف ثبت‌شده‌ای برای امروز نداری.</p>'}if(exams.length){out+='<b>🗓️ امتحان‌های نزدیک</b>'+exams.map(e=>'<div class="item"><div>'+escapeHtml(subjects.find(s=>s.id===e.subject)?.name||'درس')+'<small>'+faNums(e.date)+' · '+escapeHtml(e.topics||'')+'</small></div></div>').join('')}el.innerHTML=out}
+// KAUIP OFFLINE STUDY ASSISTANT — no network, no API key
+const aiConversation=[];
+let aiBusy=false;
+function addAiMessage(role,text,isError=false){
+ const box=document.getElementById('aiMessages');
+ const el=document.createElement('div');
+ el.className='ai-msg '+(role==='user'?'user':'bot')+(isError?' error':'');
+ if(role==='bot'){
+   const tag=document.createElement('span');tag.className='answer-tag';tag.textContent='KAUIP OFFLINE';el.appendChild(tag);
+ }
+ const body=document.createElement('span');body.textContent=text;el.appendChild(body);
+ box.appendChild(el);box.scrollTop=box.scrollHeight;
+}
+function normalizeFa(s){
+ return String(s||'').replace(/[ي]/g,'ی').replace(/[ك]/g,'ک').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).toLowerCase().trim();
+}
+function offlineMath(raw){
+ let s=normalizeFa(raw).replace(/×/g,'*').replace(/÷/g,'/').replace(/−/g,'-').replace(/\s/g,'');
+ if(!s || !/^[0-9+\-*/().%^]+$/.test(s)) return null;
+ // Recursive-descent parser: arithmetic only; no eval/Function.
+ let p=0;
+ function expr(){let v=term();while(s[p]==='+'||s[p]==='-'){let op=s[p++],b=term();v=op==='+'?v+b:v-b;}return v;}
+ function term(){let v=power();while(s[p]==='*'||s[p]==='/'){let op=s[p++],b=power();if(op==='/'&&b===0)throw Error();v=op==='*'?v*b:v/b;}return v;}
+ function power(){let v=atom();if(s[p]==='^'){p++;v=Math.pow(v,power());}return v;}
+ function atom(){if(s[p]==='+'){p++;return atom();}if(s[p]==='-'){p++;return -atom();}if(s[p]==='('){p++;let v=expr();if(s[p++]!==')')throw Error();return v;}let m=s.slice(p).match(/^(?:\d+\.?\d*|\.\d+)/);if(!m)throw Error();p+=m[0].length;return Number(m[0]);}
+ try{const v=expr();if(p!==s.length||!Number.isFinite(v))return null;return Number(v.toFixed(8)).toString();}catch(e){return null;}
+}
+const offlineTopics=[
+ [/کسر|صورت و مخرج/,'کسر بخشی از یک کل را نشان می‌دهد. عدد بالایی «صورت» و عدد پایینی «مخرج» است؛ مخرج نباید صفر باشد. برای جمع و تفریق کسرها، ابتدا مخرج مشترک پیدا کن.'],
+ [/فتوسنتز|فوتوسنتز/,'فتوسنتز فرایندی است که گیاهان سبز با کمک نور خورشید، آب و کربن‌دی‌اکسید، مواد غذایی می‌سازند و اکسیژن آزاد می‌کنند. این فرایند بیشتر در برگ‌ها و درون کلروپلاست‌ها انجام می‌شود.'],
+ [/اتم|مولکول/,'اتم کوچک‌ترین واحد سازندهٔ یک عنصر است که ویژگی‌های آن عنصر را حفظ می‌کند. مولکول از پیوند دو یا چند اتم به وجود می‌آید.'],
+ [/نیرو|حرکت|قانون اول نیوتن/,'نیرو می‌تواند حرکت یا شکل جسم را تغییر دهد. اگر نیروی خالص وارد بر جسم صفر باشد، جسم ساکن می‌ماند یا با سرعت ثابت در خط راست حرکت می‌کند.'],
+ [/چگالی/,'چگالی از تقسیم جرم بر حجم به دست می‌آید: چگالی = جرم ÷ حجم. واحدهای رایج آن کیلوگرم بر متر مکعب یا گرم بر سانتی‌متر مکعب هستند.'],
+ [/محیط|مساحت/,'محیط، اندازهٔ دور یک شکل است. مساحت، اندازهٔ سطح داخل شکل است. برای مستطیل: محیط = ۲ × (طول + عرض) و مساحت = طول × عرض.'],
+ [/درصد|درصدی/,'درصد یعنی «از هر صد». برای محاسبهٔ x درصد یک عدد، عدد را در x ضرب و بر ۱۰۰ تقسیم کن.'],
+ [/فاعل|فعل|نهاد|گزاره/,'در جمله، نهاد دربارهٔ کسی یا چیزی است که سخن می‌گوییم و گزاره خبری دربارهٔ آن می‌دهد. فعل معمولاً بخش اصلی گزاره است و انجام کار یا حالت را نشان می‌دهد.'],
+ [/اسم|فعل|صفت/,'اسم نام انسان، جانور، چیز، مکان یا مفهوم است؛ فعل انجام کار یا داشتن حالتی را نشان می‌دهد؛ صفت ویژگی اسم را بیان می‌کند.'],
+ [/انگلیسی|زبان انگلیسی|verb|noun/,'در انگلیسی، noun یعنی اسم و verb یعنی فعل. برای یادگیری بهتر، واژه را همراه با یک جملهٔ نمونه و تلفظ آن مرور کن.'],
+ [/مطالعه|درس بخوان|برنامه ریزی|تمرکز/,'یک روش ساده: ۱) هدف کوچک تعیین کن. ۲) ۲۵ دقیقه با تمرکز مطالعه کن. ۳) کتاب را ببند و نکته‌ها را از حافظه بازگو کن. ۴) چند تمرین حل کن. ۵) فردا مرور کوتاهی انجام بده.'],
+ [/سلام|درود|خوبی/,'سلام! 🌟 آماده‌ام در درس‌خواندن کمکت کنم. می‌توانی یک موضوع درسی بپرسی، عبارت ریاضی وارد کنی یا از من آزمون کوتاه بخواهی.'],
+ [/آزمون|سوال بپرس|سؤال بپرس|کوئیز/,'برای آزمون از بخش «درس‌ها» یک درس را انتخاب کن، یا از صفحهٔ خانه روی «چالش روزانه» بزن تا از بانک سؤال‌های همین پایه سؤال بگیری.'],
+ [/کمک|راهنما|چه کار/,'این کارها را می‌توانم انجام بدهم: توضیح چند مفهوم پایه، پیدا کردن سؤال از بانک داخلی، محاسبهٔ عبارت‌های ریاضی، پیشنهاد روش مطالعه و راهنمایی برای استفاده از آزمون‌ها و فلش‌کارت‌ها.']
+];
+function offlineAnswer(question){
+ const q=normalizeFa(question);
+ const math=offlineMath(question);
+ if(math!==null)return 'نتیجهٔ محاسبه: '+faNums(math)+'\n\nاگر منظورت عبارت دیگری بوده، آن را با علامت‌های +، −، ×، ÷ و پرانتز بنویس.';
+ if(/^(یک )?(آزمون|سوال|سؤال)/.test(q)||q.includes('ازم امتحان'))return 'حتماً! از بخش «ابزارها» یا «درس‌ها» می‌توانی آزمون بسازی. برای آزمون متناسب با پایهٔ '+gradeNames[state.grade]+'، پایه را از بالای صفحه انتخاب کن.';
+ let best=null,bestScore=0;
+ const tokens=q.split(/[^\p{L}\p{N}]+/u).filter(x=>x.length>2);
+ const bank=allGradeQuestions();
+ for(const item of bank){
+   const hay=normalizeFa(item[1]+' '+item[2].join(' ')+' '+item[4]);
+   let score=0;for(const t of tokens)if(hay.includes(t))score+=t.length>4?2:1;
+   if(score>bestScore){bestScore=score;best=item;}
+ }
+ if(best&&bestScore>=2){
+   const subject=subjects.find(s=>s.id===best[0])?.name||'درس';
+   return 'از بانک سؤال‌های پایهٔ '+gradeNames[state.grade]+' این مورد را پیدا کردم ('+subject+'):\n\n'+best[1]+'\n\nپاسخ درست: '+best[2][best[3]]+'\n\nتوضیح: '+best[4]+'\n\nبرای تمرین بیشتر، از بخش درس‌ها همین درس را باز کن.';
+ }
+ for(const [pattern,answer] of offlineTopics){if(pattern.test(q))return answer;}
+ return 'برای این پرسش، پاسخ دقیق در محتوای آفلاین فعلی پیدا نکردم. می‌توانی نام درس یا چند واژهٔ کلیدی را کوتاه‌تر بنویسی، یا از بخش «جست‌وجوی سؤال» در ابزارها استفاده کنی.\n\nتوجه: این نسخه آفلاین است و به اینترنت یا مدل هوش مصنوعی آنلاین وصل نمی‌شود؛ پاسخ‌هایش بر اساس نکته‌ها و بانک سؤال داخلی برنامه است.';
+}
+function sendAiMessage(textOverride){
+ const input=document.getElementById('aiInput');
+ const text=(textOverride||input.value).trim();
+ const send=document.getElementById('aiSend');
+ const status=document.getElementById('aiStatus');
+ if(!text||aiBusy)return;
+ aiConversation.push({role:'user',content:text});
+ addAiMessage('user',text);input.value='';aiBusy=true;send.disabled=true;send.textContent='...';
+ status.textContent='در حال جست‌وجو در محتوای آفلاین...';
+ setTimeout(()=>{
+   const answer=offlineAnswer(text);
+   aiConversation.push({role:'assistant',content:answer});
+   addAiMessage('assistant',answer);
+   status.textContent='پاسخ از محتوای داخلی برنامه · بدون اینترنت';
+   aiBusy=false;send.disabled=false;send.textContent='ارسال';input.focus();
+ },180);
+}
+document.getElementById('aiSend').onclick=()=>sendAiMessage();
+document.getElementById('aiInput').addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendAiMessage();}});
+document.querySelectorAll('[data-ai-prompt]').forEach(b=>b.onclick=()=>sendAiMessage(b.dataset.aiPrompt));
+document.getElementById('aiClear').onclick=()=>{aiConversation.length=0;document.getElementById('aiMessages').innerHTML='<div class="ai-msg bot"><span class="answer-tag">KAUIP OFFLINE</span>گفت‌وگو پاک شد. سؤال تازه‌ات را بنویس. 🌱</div>';document.getElementById('aiStatus').textContent='آماده‌ام؛ کاملاً آفلاین'};
+document.getElementById('aiSaveChat').onclick=()=>{
+ state.savedChat=aiConversation.slice(-60);save();
+ const blob=new Blob([JSON.stringify(state.savedChat,null,2)],{type:'application/json'});
+ const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='KAUIP_Offline_Chat.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+ document.getElementById('aiStatus').textContent='گفت‌وگو ذخیره شد.';
+};
+
+function escapeHtml(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function exportData(){const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='آموزش-نوین-پشتیبان.json';a.click();URL.revokeObjectURL(url)}
+document.querySelectorAll('[data-grade]').forEach(b=>b.onclick=()=>setGrade(b.dataset.grade));
+document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openView(b.dataset.open));
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>openView(b.dataset.view));
+document.addEventListener('click',e=>{const b=e.target.closest('[data-subject]');if(b)openQuiz(b.dataset.subject)});
+document.getElementById('subjectSearch').addEventListener('input',renderSubjects);
+document.getElementById('themeBtn').onclick=()=>{state.theme=state.theme==='dark'?'light':'dark';applyTheme();save()};
+document.getElementById('themeToggle2').onclick=()=>{state.theme=state.theme==='dark'?'light':'dark';applyTheme();save()};
+document.getElementById('addTask').onclick=()=>{const title=document.getElementById('taskTitle').value.trim();if(!title){alert('عنوان تکلیف را بنویس.');return}state.tasks.push({id:Date.now().toString(),title,subject:document.getElementById('taskSubject').value,date:document.getElementById('taskDate').value,note:document.getElementById('taskNote').value.trim(),done:false});document.getElementById('taskTitle').value='';document.getElementById('taskNote').value='';save()};
+document.getElementById('taskFilter').onchange=renderTasks;
+document.getElementById('addExam').onclick=()=>{const date=document.getElementById('examDate').value;if(!date){alert('تاریخ امتحان را انتخاب کن.');return}state.exams.push({id:Date.now().toString(),subject:document.getElementById('examSubject').value,date,topics:document.getElementById('examTopics').value.trim()});document.getElementById('examTopics').value='';save()};
+document.getElementById('saveGoal').onclick=()=>{const text=document.getElementById('dailyGoal').value.trim();if(!text){alert('هدفت را بنویس.');return}const date=new Date().toISOString().slice(0,10);state.goal[date]={text,minutes:Number(document.getElementById('dailyMinutes').value)||0};save();alert('هدف امروز ذخیره شد!')};
+document.querySelectorAll('.timerPick').forEach(b=>b.onclick=()=>{timerSeconds=Number(b.dataset.min)*60;updateTimer();document.getElementById('timerMsg').textContent='زمان مطالعه انتخاب شد.'});
+function updateTimer(){document.getElementById('timerDisplay').textContent=faNums(String(Math.floor(timerSeconds/60)).padStart(2,'0'))+':'+faNums(String(timerSeconds%60).padStart(2,'0'))}
+document.getElementById('timerStart').onclick=()=>{if(timerRunning){clearInterval(timerInterval);timerRunning=false;document.getElementById('timerStart').textContent='ادامه';return}timerRunning=true;document.getElementById('timerStart').textContent='توقف';timerInterval=setInterval(()=>{timerSeconds--;updateTimer();if(timerSeconds<=0){clearInterval(timerInterval);timerRunning=false;document.getElementById('timerStart').textContent='شروع';document.getElementById('timerMsg').textContent='آفرین! بازهٔ مطالعه تمام شد؛ کمی استراحت کن. 🔔';}},1000)};
+document.getElementById('timerReset').onclick=()=>{clearInterval(timerInterval);timerRunning=false;timerSeconds=1500;updateTimer();document.getElementById('timerStart').textContent='شروع';document.getElementById('timerMsg').textContent=''};
+
+// Local notes and safe calculator
+document.getElementById('studyNotes').value=state.notes||'';
+document.getElementById('saveNotes').onclick=()=>{state.notes=document.getElementById('studyNotes').value;save();document.getElementById('notesStatus').textContent='یادداشت‌ها روی همین دستگاه ذخیره شدند.'};
+document.getElementById('clearNotes').onclick=()=>{if(confirm('یادداشت‌ها پاک شوند؟')){document.getElementById('studyNotes').value='';state.notes='';save();document.getElementById('notesStatus').textContent='یادداشت‌ها پاک شدند.'}};
+document.getElementById('quickCalcBtn').onclick=()=>{
+ const raw=document.getElementById('quickCalcInput').value;
+ const result=offlineMath(raw),box=document.getElementById('quickCalcResult');
+ box.style.display='block';box.textContent=result===null?'عبارت معتبر نیست. از اعداد و + − × ÷، پرانتز یا ^ استفاده کن.':'نتیجه: '+faNums(result);
+};
+document.getElementById('quickCalcInput').addEventListener('keydown',e=>{if(e.key==='Enter')document.getElementById('quickCalcBtn').click()});
+document.getElementById('calcClear').onclick=()=>{document.getElementById('quickCalcInput').value='';document.getElementById('quickCalcResult').style.display='none'};
+document.getElementById('convertUnit').onclick=()=>{const v=Number(String(document.getElementById('unitValue').value).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/٫/g,'.'));const type=document.getElementById('unitType').value;const factors={'cm-m':.01,'m-cm':100,'kg-g':1000,'g-kg':.001,'min-sec':60,'h-min':60,'km-m':1000,'m-km':.001};const labels={'cm-m':'متر','m-cm':'سانتی‌متر','kg-g':'گرم','g-kg':'کیلوگرم','min-sec':'ثانیه','h-min':'دقیقه','km-m':'متر','m-km':'کیلومتر'};const box=document.getElementById('unitResult');box.style.display='block';box.textContent=Number.isFinite(v)?'نتیجه: '+faNums(String(Number((v*factors[type]).toFixed(6))))+' '+labels[type]:'لطفاً یک عدد معتبر وارد کن.'};
+const researchData={
+7:[
+['مدیریت مصرف آب در خانه','چرا صرفه‌جویی در آب اهمیت دارد؟','۱) ثبت کارهای روزانه‌ای که آب مصرف می‌کنند؛ ۲) گفت‌وگو با اعضای خانواده؛ ۳) پیدا کردن سه راهکار عملی؛ ۴) مقایسهٔ وضعیت پیش و پس از اجرای راهکارها.','می‌توان نتیجه گرفت تغییر عادت‌های کوچک، در کنار همکاری خانواده، به کاهش هدررفت آب کمک می‌کند.'],
+['دوستی و حل اختلاف','چه رفتارهایی به حل اختلاف میان دوستان کمک می‌کند؟','۱) تعریف یک موقعیت فرضی؛ ۲) نوشتن دیدگاه هر دو طرف؛ ۳) بررسی گوش‌دادن، احترام و گفت‌وگو؛ ۴) پیشنهاد یک راه‌حل منصفانه.','گفت‌وگوی محترمانه و شنیدن نظر دیگران می‌تواند به پیدا کردن راه‌حل مشترک کمک کند.'],
+['تشخیص خبر درست از شایعه','چطور پیش از بازنشر یک خبر، درستی آن را بررسی کنیم؟','۱) پیدا کردن منبع اصلی؛ ۲) بررسی تاریخ انتشار؛ ۳) مقایسه با دو منبع معتبر دیگر؛ ۴) جداکردن واقعیت از نظر شخصی.','نباید هر پیامی را بدون بررسی پذیرفت یا بازنشر کرد؛ منبع و شواهد اهمیت دارند.']
+],
+8:[
+['کاهش زباله در مدرسه','چه کارهایی می‌تواند مقدار زبالهٔ مدرسه را کمتر کند؟','۱) مشاهدهٔ نوع زباله‌های کلاس؛ ۲) دسته‌بندی کاغذ، پلاستیک و پسماند تر؛ ۳) پیشنهاد استفادهٔ دوباره و تفکیک؛ ۴) طراحی یک برنامهٔ یک‌هفته‌ای و ثبت تغییرات.','تفکیک و کاهش مصرف وسایل یک‌بارمصرف، با مشارکت دانش‌آموزان، می‌تواند به پاکیزگی مدرسه کمک کند.'],
+['تبلیغات و تصمیم‌گیری','تبلیغات چگونه بر انتخاب‌های روزمرهٔ ما اثر می‌گذارد؟','۱) انتخاب سه نمونه تبلیغ؛ ۲) مشخص‌کردن پیام و مخاطب؛ ۳) جداکردن اطلاعات واقعی از شعار؛ ۴) مقایسهٔ تصمیم قبل و بعد از بررسی شواهد.','تصمیم آگاهانه زمانی بهتر شکل می‌گیرد که نیاز، اطلاعات و شواهد را جدا از هیجان تبلیغ بررسی کنیم.'],
+['کار گروهی موفق','چه عواملی باعث موفقیت یا شکست یک گروه می‌شود؟','۱) تعیین هدف مشترک؛ ۲) تقسیم مسئولیت‌ها؛ ۳) ثبت مشکلات ارتباطی؛ ۴) بررسی نتیجه و ارائهٔ پیشنهاد برای بهترشدن همکاری.','هدف روشن، تقسیم منصفانهٔ کار و ارتباط مؤثر از عوامل مهم همکاری گروهی‌اند.']
+],
+9:[
+['امنیت و مسئولیت‌پذیری در فضای مجازی','چگونه می‌توان حضور امن‌تر و مسئولانه‌تری در اینترنت داشت؟','۱) بررسی نمونه‌هایی از اطلاعات شخصی؛ ۲) دسته‌بندی اطلاعاتی که نباید عمومی شوند؛ ۳) بررسی نشانه‌های پیام مشکوک؛ ۴) نوشتن اصول رفتار محترمانه و امن.','حفظ حریم خصوصی، بررسی پیام‌ها و رفتار محترمانه، از اصول مهم استفادهٔ مسئولانه از فضای مجازی است.'],
+['انرژی‌های تجدیدپذیر','انرژی خورشیدی و بادی چه مزایا و محدودیت‌هایی دارند؟','۱) تعریف انرژی تجدیدپذیر؛ ۲) مقایسهٔ خورشیدی و بادی؛ ۳) بررسی وابستگی به شرایط آب‌وهوا و هزینهٔ اولیه؛ ۴) جمع‌بندی با ذکر منابع.','هیچ راهکاری برای همهٔ مناطق یکسان نیست؛ انتخاب منبع انرژی به شرایط جغرافیایی و نیازها بستگی دارد.'],
+['حل مسئله با روش علمی','چگونه می‌توان یک مسئلهٔ روزمره را مرحله‌به‌مرحله بررسی کرد؟','۱) تعریف دقیق مسئله؛ ۲) طرح پرسش و فرضیه؛ ۳) جمع‌آوری داده؛ ۴) تحلیل شواهد؛ ۵) نتیجه‌گیری و بیان محدودیت‌ها.','نتیجه‌گیری باید با داده‌ها هماهنگ باشد و اگر شواهد کافی نیست، این محدودیت صادقانه بیان شود.']
+]};
+function renderResearch(){const g=document.getElementById('researchGrade').value,sel=document.getElementById('researchTopic'),items=researchData[g];sel.innerHTML=items.map((x,i)=>`<option value="${i}">${x[0]}</option>`).join('');showResearch()}
+function showResearch(){const g=document.getElementById('researchGrade').value,i=Number(document.getElementById('researchTopic').value)||0,x=researchData[g][i];document.getElementById('researchOutput').innerHTML=`<b>موضوع:</b> ${x[0]}<br><br><b>پرسش اصلی:</b> ${x[1]}<br><br><b>روش انجام تحقیق:</b><br>${x[2]}<br><br><b>نمونهٔ جمع‌بندی:</b><br>${x[3]}<br><br><small>یادآوری: این یک الگوی نمونه است؛ برای تحقیق نهایی، مشاهده‌ها، داده‌ها و منابع واقعی خودت را اضافه کن.</small>`}
+document.getElementById('researchGrade').onchange=renderResearch;document.getElementById('researchTopic').onchange=showResearch;document.getElementById('copyResearch').onclick=()=>{const el=document.getElementById('researchOutput');const text=el.innerText;if(navigator.clipboard?.writeText)navigator.clipboard.writeText(text).then(()=>alert('متن نمونه کپی شد.')).catch(()=>alert('امکان کپی خودکار نبود؛ متن را انتخاب و کپی کن.'));else alert('متن را انتخاب و کپی کن.')};
+renderResearch();
+
+document.getElementById('exportData').onclick=exportData;document.getElementById('exportData2').onclick=exportData;
+document.getElementById('clearResults').onclick=()=>{if(confirm('همهٔ نتایج آزمون پاک شوند؟')){state.results=[];save()}};
+
+function questionKey(grade,q){return String(grade)+'|'+q[0]+'|'+q[1]}
+function allGradeQuestions(){return (questionBank[state.grade]||[]).map(q=>q)}
+function startCustomQuiz(mode){
+ const bank=allGradeQuestions();if(!bank.length){alert('برای این پایه هنوز سؤال کافی ثبت نشده است.');return}
+ const count=mode==='daily'?Math.min(10,bank.length):Math.min(20,bank.length);
+ const qs=[...bank].sort(()=>Math.random()-.5).slice(0,count);
+ activeQuiz={subject:{id:'custom',name:mode==='daily'?'چالش روزانه':'آزمون جامع'},qs,index:0,correct:0,answered:false,customMode:mode};
+ document.getElementById('quizTitle').textContent=(mode==='daily'?'🔥 چالش روزانه':'🧠 آزمون جامع')+' · پایهٔ '+gradeNames[state.grade];
+ openView('quiz');renderQuestion();
+}
+function renderQuestionSearch(){
+ const input=document.getElementById('questionSearch');if(!input)return;
+ const query=input.value.trim().toLowerCase(),el=document.getElementById('questionSearchResults');
+ if(!query){el.innerHTML='<div class="empty">برای دیدن سؤال‌ها چیزی جست‌وجو کن.</div>';return}
+ const hits=allGradeQuestions().map((q,i)=>({q,i})).filter(x=>(x.q[1]+' '+x.q[2].join(' ')+' '+x.q[4]).toLowerCase().includes(query)).slice(0,30);
+ el.innerHTML=hits.length?hits.map(({q,i})=>`<div class="item"><div><div class="item-title">${escapeHtml(q[1])}</div><small>${escapeHtml(subjects.find(s=>s.id===q[0])?.name||'درس')} · پایه ${gradeNames[state.grade]}</small></div><button class="tiny" data-open-question="${i}">تمرین</button></div>`).join(''):'<div class="empty">سؤالی با این عبارت پیدا نشد.</div>';
+ el.querySelectorAll('[data-open-question]').forEach(b=>b.onclick=()=>{const q=allGradeQuestions()[Number(b.dataset.openQuestion)];const subj=subjects.find(x=>x.id===q[0])||{id:q[0],name:'تمرین'};activeQuiz={subject:subj,qs:[q],index:0,correct:0,answered:false,customMode:'single'};document.getElementById('quizTitle').textContent='تمرین سؤال انتخابی';openView('quiz');renderQuestion()});
+}
+let flashcardOrder=[];
+function renderFlashcards(){
+ const el=document.getElementById('flashcards');if(!el)return;
+ const bank=flashcardOrder.length?flashcardOrder:allGradeQuestions().map((q,i)=>i);
+ el.innerHTML=bank.length?bank.slice(0,30).map(i=>{const q=allGradeQuestions()[i];return `<details class="item" style="display:block"><summary style="cursor:pointer;font-weight:bold">${escapeHtml(q[1])}</summary><div class="feedback"><b>پاسخ:</b> ${escapeHtml(q[2][q[3]])}<br><small>${escapeHtml(q[4])}</small></div></details>`}).join(''):'<div class="empty">فلش‌کارتی برای این پایه وجود ندارد.</div>';
+}
+function renderFavorites(){
+ const el=document.getElementById('favoriteList');if(!el)return;
+ const found=[];
+ for(const key of state.favorites){const parts=key.split('|');const grade=Number(parts.shift());const subj=parts.shift();const questionText=parts.join('|');const q=(questionBank[grade]||[]).find(x=>x[0]===subj&&x[1]===questionText);if(q)found.push({grade,q})}
+ el.innerHTML=found.length?found.map(({grade,q},i)=>`<div class="item"><div><div class="item-title">${escapeHtml(q[1])}</div><small>پایهٔ ${gradeNames[grade]} · پاسخ: ${escapeHtml(q[2][q[3]])}</small></div><button class="tiny" data-remove-fav="${i}">حذف</button></div>`).join(''):'<div class="empty">هنوز سؤالی ذخیره نکرده‌ای. در صفحهٔ آزمون روی «ذخیرهٔ سؤال» بزن.</div>';
+ el.querySelectorAll('[data-remove-fav]').forEach(b=>b.onclick=()=>{const item=found[Number(b.dataset.removeFav)];state.favorites=state.favorites.filter(k=>k!==questionKey(item.grade,item.q));save();renderFavorites()});
+}
+function renderAchievements(){
+ const el=document.getElementById('achievementList');if(!el)return;
+ const total=state.results.length,correct=state.results.reduce((a,r)=>a+r.correct,0),done=state.tasks.filter(t=>t.done).length;
+ const badges=[['🌱','شروع یادگیری',total>=1,'اولین آزمون را انجام بده.'],['📚','تمرین‌کار',total>=5,'۵ آزمون ثبت کن.'],['🎯','دقت بالا',state.results.some(r=>r.accuracy>=80),'در یک آزمون به دقت ۸۰٪ برس.'],['📝','مسئولیت‌پذیر',done>=5,'۵ تکلیف را کامل کن.'],['⭐','صد پاسخ صحیح',correct>=100,'مجموع پاسخ‌های صحیح را به ۱۰۰ برسان.']];
+ el.innerHTML=badges.map(b=>`<div class="item" style="opacity:${b[2]?1:.55}"><div><div class="item-title">${b[0]} ${b[1]} ${b[2]?'✓':''}</div><small>${b[2]?'نشان دریافت شده':b[3]}</small></div></div>`).join('');
+}
+document.getElementById('mixedExam').onclick=()=>startCustomQuiz('mixed');
+document.getElementById('dailyChallenge').onclick=()=>startCustomQuiz('daily');
+document.querySelectorAll('[data-action="daily"]').forEach(b=>b.onclick=()=>startCustomQuiz('daily'));
+document.getElementById('questionSearch').addEventListener('input',renderQuestionSearch);
+document.getElementById('shuffleCards').onclick=()=>{flashcardOrder=allGradeQuestions().map((q,i)=>i).sort(()=>Math.random()-.5);renderFlashcards()};
+document.getElementById('resetCards').onclick=()=>{flashcardOrder=[];renderFlashcards()};
+document.getElementById('exportAllData').onclick=()=>{const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='آموزش-نوین-پشتیبان.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+document.getElementById('importDataFile').onchange=async e=>{const f=e.target.files?.[0];if(!f)return;try{const imported=JSON.parse(await f.text());if(!imported||typeof imported!=='object')throw Error('bad');state={...state,...imported};if(!Array.isArray(state.favorites))state.favorites=[];save();renderFavorites();renderAchievements();alert('پشتیبان با موفقیت وارد شد.')}catch(err){alert('فایل پشتیبان معتبر نیست.')}e.target.value=''};
+function renderBankStats(){
+ const box=document.getElementById('bankStats'); if(!box)return;
+ const counts=[7,8,9].map(g=>({g,n:questionBank[g].length}));
+ box.innerHTML=counts.map(x=>`<div style="display:flex;justify-content:space-between;gap:8px"><b>پایهٔ ${gradeNames[x.g]}</b><span>${faNums(x.n)} سؤال</span></div>`).join('')+
+ `<hr style="border:0;border-top:1px solid var(--line);margin:8px 0"><b>مجموع بانک: ${faNums(counts.reduce((a,x)=>a+x.n,0))} سؤال</b>`;
+}
+function init(){renderBankStats();applyTheme();setGrade(state.grade||7);fillSubjectSelects();renderHomeSubjects();renderSubjects();save();updateTimer()}
+init();
+</script>
+</body></html>
